@@ -1,0 +1,37 @@
+# Himalayan Lingua AI
+
+Himalayan Lingua AI is a community-driven language technology project for Lepcha and Bhutia. LinguaData Engine will manage governed data acquisition and curation. Himalayan Sahayak will provide citizen-facing language tools.
+
+Phase 01 adds a reviewed source registry and a metadata-only discovery CLI. The local FastAPI application from Phase 00 remains available. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
+
+## Discover sources
+
+```powershell
+uv run --locked python -m lingua_data.discovery check
+uv run --locked python -m lingua_data.discovery list --language lep
+uv run --locked python -m lingua_data.discovery search --provider github --query Drenjongke
+```
+
+See [source verification](research/SOURCE_VERIFICATION.md) and the [acquisition plan](research/DATA_ACQUISITION_PLAN.md) for source evidence, rights and next steps.
+
+## Run locally
+
+Use uv with CPython 3.11 (preferred) or 3.12. On this laptop use the installed 3.12. Use the workspace cache on Windows if the shared uv cache is inaccessible.
+
+```powershell
+$env:UV_CACHE_DIR = Join-Path $PWD '.uv-cache'
+uv sync --locked --python 3.12
+uv run --locked uvicorn services.api.main:create_app --factory --host 127.0.0.1 --port 8000 --workers 1
+```
+
+Open [API documentation](http://127.0.0.1:8000/docs) or call `Invoke-RestMethod http://127.0.0.1:8000/health` from another terminal. A successful response contains `{"status":"ok"}` and indicates API liveness.
+
+To customize settings, copy `.env.example` to `.env`, then add `--env-file .env` to the server command. Worker and memory settings are budgets reserved for future data jobs. Uvicorn's process count is set separately by its CLI flag.
+
+```powershell
+uv run --locked pytest
+uv run --locked ruff check .
+uv run --locked ruff format --check .
+```
+
+See [hardware](docs/HARDWARE_REPORT.md), [dependencies](docs/DEPENDENCY_MATRIX.md), [governance](docs/DATA_GOVERNANCE.md), and [research](docs/RESEARCH_LOG.md).

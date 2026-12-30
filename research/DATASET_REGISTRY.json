@@ -1,0 +1,1110 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "meta-sikkimese",
+      "title": "Meta Omnilingual ASR Corpus: Sikkimese subset",
+      "url": "https://huggingface.co/datasets/facebook/omnilingual-asr-corpus/tree/8648ba8946377697b427ae952076e49fc0e5e44d/data/sip_Tibt",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Publisher language tag and sip_Tibt configuration identify Sikkimese in Tibetan script.",
+      "modality": [
+        "speech",
+        "audio-transcript pairs"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Four Parquets in data/sip_Tibt: dev-00000-of-00001, test-00000-of-00001, train-00000-of-00002, train-00001-of-00002.",
+      "formats": [
+        "Parquet"
+      ],
+      "reported_size": "Meta model results report 4.4 training hours for sip_Tibt.",
+      "verified_size": "1,359,395,352 bytes across all four files per pinned Hub tree. Viewer size API lists 292 train, 167 dev and 217 test rows (676 total).",
+      "revision": "8648ba8946377697b427ae952076e49fc0e5e44d",
+      "licence": "CC BY 4.0 per dataset card.",
+      "training_permission": "Permitted by published licence with attribution and other applicable rights. Confirm consent scope for proposed downstream use.",
+      "redistribution_permission": "Permitted under CC BY 4.0 with attribution, notices and changes indicated. Apply privacy and consent checks separately.",
+      "authentication": "Public Hub, gated=false.",
+      "download_instructions": "After transfer approval, use the pinned tree and select only sip_Tibt. Preserve upstream split membership. For first review use the Hub viewer or bounded evaluation-only access.",
+      "linguistic_validation": "Have Bhutia reviewers confirm dialect, Tibetan-script orthography, alignment and speaker/session separation. Check licence and voice consent separately before any TTS use.",
+      "evidence_urls": [
+        "https://huggingface.co/datasets/facebook/omnilingual-asr-corpus",
+        "https://huggingface.co/api/datasets/facebook/omnilingual-asr-corpus/tree/8648ba8946377697b427ae952076e49fc0e5e44d/data/sip_Tibt",
+        "https://datasets-server.huggingface.co/size?dataset=facebook%2Fomnilingual-asr-corpus",
+        "https://github.com/facebookresearch/omnilingual-asr/blob/81f51e224ce9e74b02cc2a3eaf21b2d91d743455/per_language_results_table_7B_llm_asr.csv"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "icu-pos",
+      "title": "ICU Linguistics Lab Drenjongke POS corpus",
+      "url": "https://github.com/ICULingLab/drenjongke/tree/6e722f2f7c673bee48aa980540b1c151ddfe5727",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Lab explicitly identifies Sikkim Drenjongke. Confirm column scripts from controlled ingestion.",
+      "modality": [
+        "monolingual text",
+        "POS-tagged text"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "DrenjongkeCorpus.tsv and DrenjongkeSentences.txt.",
+      "formats": [
+        "TSV",
+        "TXT"
+      ],
+      "reported_size": "Repository: 275 sentences, 1,366 tokens, 34 POS tags. Paper reports 1,379 tokens.",
+      "verified_size": "122,563-byte TSV and 31,942-byte TXT, GitHub tree metadata.",
+      "revision": "6e722f2f7c673bee48aa980540b1c151ddfe5727",
+      "licence": "GPL-3.0 at repository level. Archive upstream phrase-book/lyrics rights require separate review.",
+      "training_permission": "Conditional. Confirm scope for embedded source material and train a model only after rights review.",
+      "redistribution_permission": "Repository licence conditions apply to covered material. Confirm underlying text rights and model release terms.",
+      "authentication": "None for public files.",
+      "download_instructions": "Open each data file at the pinned commit and use Raw after approval. Record Git blob IDs and compute SHA-256 on acquisition.",
+      "linguistic_validation": "Audit variants of the token totals, orthography, tokenization, POS tags, source overlap and whether any bilingual columns are present.",
+      "evidence_urls": [
+        "https://api.github.com/repos/ICULingLab/drenjongke/git/trees/6e722f2f7c673bee48aa980540b1c151ddfe5727",
+        "https://aclanthology.org/2020.aacl-srw.9/"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "asjp-lepcha",
+      "title": "ASJP Lepcha wordlist",
+      "url": "https://asjp.clld.org/languages/LEPCHA",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "ISO lep and Glottocode lepc1244 on record.",
+      "modality": [
+        "lexicon",
+        "pronunciation reference"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Individual wordlist via download menu. ASJP phonetic notation.",
+      "formats": [
+        "ASJP text",
+        "JSON"
+      ],
+      "reported_size": "Single comparative wordlist.",
+      "verified_size": "Unknown. No asset body fetched.",
+      "revision": "Unknown.",
+      "licence": "CC BY 4.0 per ASJP.",
+      "training_permission": "Permitted for covered data subject to attribution and applicable item rights.",
+      "redistribution_permission": "Permitted under CC BY 4.0 with attribution.",
+      "authentication": "None indicated.",
+      "download_instructions": "Use the individual wordlist download menu. Avoid the entire multilingual dump.",
+      "linguistic_validation": "Check phonetic notation against dialect and modern spelling. Collect verified native-script forms and audio independently.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "asjp-sikkimese",
+      "title": "ASJP Sikkimese wordlist",
+      "url": "https://asjp.clld.org/languages/SIKKIMESE",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "ISO sip, Glottocode sikk1242, sourced to Mukherjee's Sikkimese comparison.",
+      "modality": [
+        "lexicon",
+        "pronunciation reference"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Individual wordlist via download menu. ASJP phonetic notation.",
+      "formats": [
+        "ASJP text",
+        "JSON"
+      ],
+      "reported_size": "Single comparative wordlist.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "CC BY 4.0 per ASJP.",
+      "training_permission": "Permitted for covered data subject to attribution and applicable item rights.",
+      "redistribution_permission": "Permitted under CC BY 4.0 with attribution.",
+      "authentication": "None indicated.",
+      "download_instructions": "Open the single-language wordlist and select its export.",
+      "linguistic_validation": "Have reviewers map notation to Sikkimese dialect and orthography before lexicon promotion.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "mainwaring-1898",
+      "title": "Mainwaring–Grünwedel Lepcha dictionary (1898)",
+      "url": "https://archive.org/details/cu31924023194198",
+      "languages": [
+        "lep",
+        "eng"
+      ],
+      "language_evidence": "Edition identifies Lepcha with English dictionary material. Historical orthography.",
+      "modality": [
+        "scanned documents",
+        "lexicon",
+        "OCR derivative text"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "cu31924023194198.pdf, _djvu.txt, _djvu.xml and scan metadata. Commons has a separate PDF derivative.",
+      "formats": [
+        "PDF",
+        "TXT",
+        "XML"
+      ],
+      "reported_size": "Commons copy: 580 pages and displayed 25.27 MB.",
+      "verified_size": "Internet Archive metadata: PDF 36,467,813 B, DjVu text 2,295,592 B, DjVu XML 27,972,504 B. Those sizes apply to the IA versions only.",
+      "revision": "1898 edition; Internet Archive item cu31924023194198",
+      "licence": "Commons marks its scan public domain in the US and free of known copyright restrictions.",
+      "training_permission": "Eligible where edition and digitization are public domain. Confirm for the intended jurisdictions and artifact.",
+      "redistribution_permission": "Same jurisdiction and artifact check before distribution.",
+      "authentication": "None indicated.",
+      "download_instructions": "Use Internet Archive download options for the exact filename, or the separate Commons file record. Start with text derivative or selected scan pages after approval.",
+      "linguistic_validation": "Verify scan-to-text fidelity, historical spellings and script. Treat legacy OCR as unreviewed.",
+      "evidence_urls": [
+        "https://archive.org/metadata/cu31924023194198",
+        "https://commons.wikimedia.org/wiki/File:Dictionary_of_the_Lepcha-language_(IA_cu31924023194198).pdf"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "kaikki-lepcha",
+      "title": "Kaikki French Wiktionary Lepcha extract",
+      "url": "https://kaikki.org/frwiktionary/Lepcha/index.html",
+      "languages": [
+        "lep",
+        "fra"
+      ],
+      "language_evidence": "Lepcha entry subset with French glosses, not sentence bitext.",
+      "modality": [
+        "lexicon",
+        "glosses"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Postprocessed Lepcha JSONL; publisher marks this per-language export deprecated.",
+      "formats": [
+        "JSONL"
+      ],
+      "reported_size": "1,172 distinct forms; 689.7 kB as displayed.",
+      "verified_size": "HEAD 200, Content-Length 706,272 bytes.",
+      "revision": "2026-12-01 frwiktionary dump (as credited)",
+      "licence": "Upstream Wiktionary CC BY-SA 4.0 text terms. Trace imported and merged fields separately.",
+      "training_permission": "Conditional. Keep provenance and attribution. Review scope of third-party fields and downstream obligations.",
+      "redistribution_permission": "Conditional under upstream attribution/share-alike for covered derivatives. Exclude unclear merged fields and linked media.",
+      "authentication": "None.",
+      "download_instructions": "Follow the page download link for the small language-specific extract. Preserve the source edition and page attribution.",
+      "linguistic_validation": "Review language codes, native script, variant spellings, glosses and pronunciation fields.",
+      "evidence_urls": [
+        "https://kaikki.org/frwiktionary/Lepcha/kaikki.org-dictionary-Lepcha.jsonl",
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "kaikki-sikkimese",
+      "title": "Kaikki English Wiktionary Sikkimese extract",
+      "url": "https://kaikki.org/dictionary/Sikkimese/index.html",
+      "languages": [
+        "sip",
+        "eng"
+      ],
+      "language_evidence": "Wiki extraction category Sikkimese, English glosses. Verify item identities.",
+      "modality": [
+        "lexicon",
+        "glosses"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Postprocessed Sikkimese JSONL; per-language export deprecated.",
+      "formats": [
+        "JSONL"
+      ],
+      "reported_size": "942 distinct word forms and 990.7 kB as displayed.",
+      "verified_size": "HEAD 200, Content-Length 1,014,453 bytes.",
+      "revision": "2026-10-01 enwiktionary dump (as credited)",
+      "licence": "Upstream Wiktionary CC BY-SA 4.0 or GFDL options for covered text. Check merged fields separately.",
+      "training_permission": "Conditional with recorded attribution and field-level provenance. Review downstream obligations.",
+      "redistribution_permission": "Conditional under the chosen upstream licence. Exclude fields or media with unclear rights.",
+      "authentication": "None.",
+      "download_instructions": "Use the linked per-language JSONL while available. Preserve source entry URLs and snapshot date.",
+      "linguistic_validation": "Check Bhutia versus Tibetan forms and translations, orthography and IPA accuracy.",
+      "evidence_urls": [
+        "https://kaikki.org/dictionary/Sikkimese/kaikki.org-dictionary-Sikkimese.jsonl",
+        "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "bhartiocr-lep",
+      "title": "BhartiOCR Lepcha synthetic subset",
+      "url": "https://huggingface.co/datasets/broadintelligencelabs/BhartiOCR",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Pinned path data/lepcha and publisher code lep, script Lepc. No verified sip artifact in the inspected tree.",
+      "modality": [
+        "OCR images",
+        "synthetic labels"
+      ],
+      "access": "gated",
+      "available_files": "50 lep_train_*.tar shards. Card describes paired WebP images and JSON labels.",
+      "formats": [
+        "TAR",
+        "WebP",
+        "JSON"
+      ],
+      "reported_size": "250,000 synthetic samples across 50 shards per card.",
+      "verified_size": "2,067,875,840 bytes over 50 TAR entries in pinned Hub tree. No payload access tested.",
+      "revision": "d2d83c6657179b8a957c723d151c6c8dfbc0b642",
+      "licence": "Hub other. Code/generated metadata Apache-2.0 per card, upstream corpora and fonts have separate terms.",
+      "training_permission": "Pending approval and upstream rights check for Lepcha specifically.",
+      "redistribution_permission": "Unverified for shard payloads. Request text, label and image redistribution scope.",
+      "authentication": "HF account, manual approval and read token for shards. Public API metadata available.",
+      "download_instructions": "Sign in, request access and accept publisher terms. After approval and rights verification, pin this revision and target only data/lepcha. Ask for one shard or a small authorized sample first.",
+      "linguistic_validation": "Native reviewers check label language, repeated text, glyph shaping and OCR boxes. Keep separate from real OCR evaluation.",
+      "evidence_urls": [
+        "https://huggingface.co/api/datasets/broadintelligencelabs/BhartiOCR/tree/d2d83c6657179b8a957c723d151c6c8dfbc0b642/data/lepcha?limit=100",
+        "https://huggingface.co/datasets/Faizaniqbal/BhartiOCR",
+        "https://github.com/Faizaniqbal52/BhartiOCR"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "iculd-words",
+      "title": "PhoPhoNO ICULD-0002 Drenjongke words",
+      "url": "https://phophono.aa-ken.jp/drenjongke/words.php",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Archive identifies Sikkim Drenjongke (Bhutia/Lhoke).",
+      "modality": [
+        "speech",
+        "word-level text",
+        "pronunciation"
+      ],
+      "access": "permission-required",
+      "available_files": "Original recordings on request. Archive lists accompanying text. Exact archive filenames and encoder format unconfirmed.",
+      "formats": [
+        "16-bit 44.1 kHz audio (container unverified)",
+        "text"
+      ],
+      "reported_size": "609.3 MB and 63.5 minutes in PhoPhoNO inventory.",
+      "verified_size": "Publisher inventory observed. Direct words URL timed out during independent check.",
+      "revision": "Unknown.",
+      "licence": "Archive request conditions. Verify original-recording terms with ICU.",
+      "training_permission": "Request explicit rights for ASR training, evaluation and cloud processing.",
+      "redistribution_permission": "Unverified. Request written permission for redistribution or derived outputs.",
+      "authentication": "Archive Audio Request Form; manual approval.",
+      "download_instructions": "Submit the ICU Audio Request Form naming ICULD-0002. Request one sample, transcript manifest, speaker grouping and written scope.",
+      "linguistic_validation": "Review list prompts against recordings, pronunciation, dialect and speaker IDs. Treat isolated words separately from continuous speech.",
+      "evidence_urls": [
+        "https://phophono.aa-ken.jp/",
+        "https://phophono.aa-ken.jp/drenjongke.php",
+        "https://forms.gle/FZvb6hd5Nw3KfCH88"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "iculd-frames",
+      "title": "PhoPhoNO ICULD-0003 Drenjongke words in frame sentences",
+      "url": "https://phophono.aa-ken.jp/drenjongke.php",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Publisher labels Drenjongke frame sentences from Sikkim.",
+      "modality": [
+        "speech",
+        "prompt text"
+      ],
+      "access": "permission-required",
+      "available_files": "Original audio and text listed. Alignment and file inventory not disclosed at this level.",
+      "formats": [
+        "16-bit 44.1 kHz audio (container unverified)",
+        "text"
+      ],
+      "reported_size": "1300.1 MB; 121.6 minutes per archive.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Archive research request conditions; confirm item terms.",
+      "training_permission": "Obtain written experimental and downstream scope.",
+      "redistribution_permission": "Unverified, requires confirmation.",
+      "authentication": "Archive Audio Request Form; manual approval.",
+      "download_instructions": "Request deposit ICULD-0003 via archive form and request speaker/session manifest and aligned prompts.",
+      "linguistic_validation": "Check repeated carrier phrases, dialect, prompt fidelity and session separation.",
+      "evidence_urls": [
+        "https://forms.gle/FZvb6hd5Nw3KfCH88"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "iculd-phonetics",
+      "title": "ICULD-0005 and 0009 phonetic recordings",
+      "url": "https://phophono.aa-ken.jp/drenjongke.php",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "ICU descriptive records explicitly identify Drenjongke/Sikkimese.",
+      "modality": [
+        "speech",
+        "phonetic labels",
+        "electroglottography"
+      ],
+      "access": "restricted",
+      "available_files": "Repository records describe fricatives (0005) and sound-word recordings (0009). Files released through requests.",
+      "formats": [
+        "text",
+        "audio",
+        "EGG (0005; container unverified)"
+      ],
+      "reported_size": "0005 report: 21.6 minutes and 12 speakers. 0009 reports one speaker.",
+      "verified_size": "Inventory and access notices verified; bytes unknown.",
+      "revision": "Unknown.",
+      "licence": "Research purpose only per ICU deposit descriptions.",
+      "training_permission": "Research-only scope stated. Ask ICU to confirm ML use, demo and any intended deployment separately.",
+      "redistribution_permission": "No redistribution grant found.",
+      "authentication": "Archive form, deposit-specific approval.",
+      "download_instructions": "Request named deposit through official form or contact icu.langdb@gmail.com.",
+      "linguistic_validation": "Review phonetic labels, recording sessions and limited speaker/dialect coverage.",
+      "evidence_urls": [
+        "https://icu.repo.nii.ac.jp/record/4959/files/5_ICULD0005.pdf",
+        "https://icu.repo.nii.ac.jp/record/4963/files/9_ICULD0009.pdf",
+        "https://forms.gle/FZvb6hd5Nw3KfCH88"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "iculd-rhymes",
+      "title": "PhoPhoNO ICULD-0008 Drenjongke nursery rhyme materials",
+      "url": "https://phophono.aa-ken.jp/drenjongke/nr.php",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Publisher labels Sikkim Drenjongke nursery rhymes.",
+      "modality": [
+        "recordings",
+        "lyric sheets"
+      ],
+      "access": "restricted",
+      "available_files": "Publisher links a score ZIP and a read/sung recording ZIP. Second filename indicates videos; inner formats unverified.",
+      "formats": [
+        "ZIP"
+      ],
+      "reported_size": "Publisher lists 3.9 MB score and 86.5 MB recording package.",
+      "verified_size": "Link destinations discovered; asset lengths unverified.",
+      "revision": "Unknown.",
+      "licence": "Archive landing describes free download. Training and redistribution licence for this item unconfirmed.",
+      "training_permission": "Excluded from acquisition queue. Confirm rights for any spoken-only, nonmusical recordings with ICU before use.",
+      "redistribution_permission": "Unverified for original or derived materials.",
+      "authentication": "No login indicated on landing page.",
+      "download_instructions": "Ask ICU for separately licensed spoken-only materials if relevant. No automated download of either package.",
+      "linguistic_validation": "Separate spoken material from singing and confirm dialect, consent and transcription.",
+      "evidence_urls": [
+        "https://phophono.aa-ken.jp/drenjongke.php"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "ipr-herald",
+      "title": "Sikkim Herald Lepcha and Bhutia editions",
+      "url": "https://ipr.sikkim.gov.in/documents/",
+      "languages": [
+        "lep",
+        "sip",
+        "eng"
+      ],
+      "language_evidence": "Publisher labels Lepcha, Bhutia, Tibetan and English editions separately. Paired articles not yet established.",
+      "modality": [
+        "monolingual text",
+        "scanned or digital documents",
+        "parallel-text lead"
+      ],
+      "access": "permission-required",
+      "available_files": "Issue PDFs under document and Herald catalogues. Individual sample shows Lepcha edition imprint.",
+      "formats": [
+        "PDF"
+      ],
+      "reported_size": "Selected editions visible. No catalogue-wide total verified.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "No item-level training or redistribution grant found.",
+      "training_permission": "Request IPR authorization for extraction, training, benchmarks and cloud storage.",
+      "redistribution_permission": "Request permission for original pages, transcriptions, images and released data.",
+      "authentication": "Public catalogue. Written permission needed for project use.",
+      "download_instructions": "Ask IPR from official contact page for exact matching issues and a few native-source exports. Use View/Download on named editions only after scoped clearance.",
+      "linguistic_validation": "Review OCR text layer and typography, validate language and align articles manually across matching dates. Separate layouts by issue family.",
+      "evidence_urls": [
+        "https://ipr.sikkim.gov.in/Home/SikkimHeraldList",
+        "https://ipr.sikkim.gov.in/Home/SikkimHeraldList?page=18",
+        "https://ipr.sikkim.gov.in/"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "sikkim-learning",
+      "title": "Sikkim state language education resources",
+      "url": "https://www.sikkim.gov.in/media/news-announcement/news-info?name=IPR+Launches+e-Language+Learning+Series+to+Uphold+HCM%E2%80%99s+Vision+of+Cultural+Preservation",
+      "languages": [
+        "lep",
+        "sip"
+      ],
+      "language_evidence": "Government release distinguishes Lepcha, Bhutia and Tibetan language series. Education annual report separately names Lepcha/Bhutia teaching materials.",
+      "modality": [
+        "educational text",
+        "instructional media",
+        "parallel-text lead"
+      ],
+      "access": "permission-required",
+      "available_files": "Announcement and annual report confirmed. Lesson masters, scripts, and textbook corpus inventory unverified.",
+      "formats": [
+        "HTML",
+        "PDF (documentation)"
+      ],
+      "reported_size": "Unknown for lesson or dataset assets.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "No training licence found.",
+      "training_permission": "Request authorized excerpts, consent and training rights from IPR or Education Department.",
+      "redistribution_permission": "No grant found. Ask about published excerpts and derivative release.",
+      "authentication": "Public announcements. Request authorized export from custodian.",
+      "download_instructions": "Ask Education Department Languages & Textbooks/SCERT and IPR for named titles, digital masters, lesson scripts and consented spoken recordings.",
+      "linguistic_validation": "Confirm regional variants, lesson language, aligned translation and modern school orthography.",
+      "evidence_urls": [
+        "https://www.education.sikkim.gov.in/generalsection/UploadedFiles/AnnualReport/15.pdf",
+        "https://education.sikkim.gov.in/GeneralSection/UploadedFiles/TendersEOI/13.pdf"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "lsi-sikkim",
+      "title": "Linguistic Survey of India: Sikkim Part I",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/34829/download/38517/LSI_SIKKIM_PART_I.pdf",
+      "languages": [
+        "lep",
+        "sip"
+      ],
+      "language_evidence": "Survey resource examines Sikkim language varieties; ASJP Sikkimese traces item to the Bhutia comparison chapter.",
+      "modality": [
+        "scanned or digital documents",
+        "linguistic text",
+        "lexical examples"
+      ],
+      "access": "permission-required",
+      "available_files": "One government PDF. Supplementary digital dataset unverified.",
+      "formats": [
+        "PDF"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Sikkim Part I catalogue 34829",
+      "licence": "No item-level ML or redistribution grant verified.",
+      "training_permission": "Ask Census Language Division for rights clearance and structured forms.",
+      "redistribution_permission": "Unverified; obtain permission before republishing pages or annotations.",
+      "authentication": "Public PDF; project reuse permission unresolved.",
+      "download_instructions": "Request a scoped export or rights confirmation from the Census Language Division. Work from the named edition.",
+      "linguistic_validation": "Review source dialects, historical transcription and alignment against modern speaker judgements.",
+      "evidence_urls": [
+        "https://asjp.clld.org/languages/SIKKIMESE"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "rong-archive",
+      "title": "Rong Digital Archive",
+      "url": "https://www.rongarchive.org/",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Community archive describes Lepcha script, romanization, glosses and pronunciation.",
+      "modality": [
+        "lexicon",
+        "pronunciation recordings"
+      ],
+      "access": "permission-required",
+      "available_files": "Browsable dictionary and pronunciation records described. Bulk file export unverified.",
+      "formats": [
+        "HTML",
+        "audio (format unverified)"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "No item-level ML or redistribution grant confirmed.",
+      "training_permission": "Request limited authorized export and speaker-consent evidence.",
+      "redistribution_permission": "Request explicit corpus and derived-artifact terms.",
+      "authentication": "Public landing. Authorized export requires contacting custodians.",
+      "download_instructions": "Use archive partnership/contact route for a named sample, glosses, provenance and consent. Avoid bulk scraping.",
+      "linguistic_validation": "Check region, age and orthography variants, provenance and pronunciation agreement.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "hellobhutia",
+      "title": "Hello Bhutia community dictionary",
+      "url": "https://hellobhutia.com/introduction/",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Site explicitly identifies Sikkimese Bhutia/Lho kay.",
+      "modality": [
+        "lexicon",
+        "phrases",
+        "pronunciation lead"
+      ],
+      "access": "permission-required",
+      "available_files": "Browsable learning site. Export inventory and file types beyond HTML unverified.",
+      "formats": [
+        "HTML"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "No explicit project reuse licence found.",
+      "training_permission": "Written permission required before using in training.",
+      "redistribution_permission": "Unverified. Ask for explicit lexicon and media redistribution scope.",
+      "authentication": "Public site, custodian approval for export.",
+      "download_instructions": "Ask maintainers for approved lexicon export, glosses and audio with speaker consent.",
+      "linguistic_validation": "Check dialect, native script, source attribution and accuracy of glosses.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "grn-lepcha",
+      "title": "Global Recordings Network Lepcha catalogue",
+      "url": "https://globalrecordings.net/en/language/lep",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Publisher uses code lep for recordings. Catalogue includes material with varying speech/music content.",
+      "modality": [
+        "speech lead",
+        "recordings"
+      ],
+      "access": "restricted",
+      "available_files": "Programmes listed as MP3 downloads. Matching transcripts not verified.",
+      "formats": [
+        "MP3"
+      ],
+      "reported_size": "No total retained; per-programme metadata varies.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "GRN licensing describes attribution, noncommercial and share-alike terms for covered recordings; confirm specific programme.",
+      "training_permission": "Request written approval for a nonmusical spoken-only export, model use and consent before acquisition.",
+      "redistribution_permission": "Subject to exact programme terms and rights; do not redistribute pending review.",
+      "authentication": "Public programme listings. Ask GRN Copyright Office for project scope.",
+      "download_instructions": "Use catalogue to identify programmes, then contact Copyright Office for spoken-only clips and authorised matching transcripts.",
+      "linguistic_validation": "Verify speech segment language and provenance, speaker permissions and transcript pairing. Exclude music.",
+      "evidence_urls": [
+        "https://globalrecordings.net/en/terms-and-conditions",
+        "https://grn.org.au/copyright-and-licensing/"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "dbs-lepcha",
+      "title": "Digital Bible Society Lepcha 1989 edition",
+      "url": "https://arc.dbs.org/data/scripture/LEPNTP/index.html",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Archive explicitly lists lep, Lepc, 1989 edition.",
+      "modality": [
+        "monolingual text",
+        "verse-alignment lead"
+      ],
+      "access": "permission-required",
+      "available_files": "Archive lists New Testament and selected Old Testament material; machine-readable release and pairing with another edition not verified.",
+      "formats": [
+        "HTML catalogue",
+        "print scans referenced"
+      ],
+      "reported_size": "New Testament plus selected Old Testament books.",
+      "verified_size": "Unknown.",
+      "revision": "LEPNTP, 1989",
+      "licence": "Edition-specific reuse licence unverified.",
+      "training_permission": "Ask rights holder for named edition and adaptation permission. Do not infer training rights from catalogue.",
+      "redistribution_permission": "Unverified, seek explicit permission for corpus and aligned derivatives.",
+      "authentication": "Catalogue public. Dataset release is unverified.",
+      "download_instructions": "Contact DBS and identified translation rights holder for authorized text and exact verse mapping before acquisition.",
+      "linguistic_validation": "Verify canon identifiers, language, orthography, attribution and domain limitations.",
+      "evidence_urls": [
+        "https://worldbibles.org/language_detail/eng/lep/Lepcha"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "olac",
+      "title": "Open Language Archives Community target-language catalogues",
+      "url": "http://www.language-archives.org/",
+      "languages": [],
+      "language_evidence": "Target-code searches lep and sip intended; no deposit identity verified.",
+      "modality": [
+        "catalogue"
+      ],
+      "access": "unavailable",
+      "available_files": "Language-specific record pages returned HTTP 418 to this client.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Unknown.",
+      "training_permission": "No corpus or permission established.",
+      "redistribution_permission": "No corpus or permission established.",
+      "authentication": "Catalogue access unavailable in this run.",
+      "download_instructions": "Retry from a normal browser and search by ISO code, alternative names and linked archives. Do not bypass access controls.",
+      "linguistic_validation": "Once a deposit is found, verify identity, rights and derivative separation.",
+      "evidence_urls": [
+        "https://www.language-archives.org/language/lep",
+        "https://www.language-archives.org/language/sip"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "elar",
+      "title": "Endangered Languages Archive",
+      "url": "https://www.elararchive.org/",
+      "languages": [],
+      "language_evidence": "Indexed searches did not establish an exact lep or sip deposit.",
+      "modality": [
+        "catalogue"
+      ],
+      "access": "unavailable",
+      "available_files": "Entry point returned HTTP 403 to this client. University directory documents possible login for deposits.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Unknown.",
+      "training_permission": "No specific deposit or grant verified.",
+      "redistribution_permission": "No specific deposit or grant verified.",
+      "authentication": "Browser access and item conditions vary.",
+      "download_instructions": "Use the official browser catalogue or contact ELAR support and request deposit IDs for lep, sip and aliases. Follow login and item permissions.",
+      "linguistic_validation": "Check metadata, dialect, consent and depositor licence before acquisition.",
+      "evidence_urls": [
+        "https://databases.ub.unibe.ch/en/endangered-languages-archive-elar/454"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "sidhela",
+      "title": "Sikkim University regional language archive",
+      "url": "https://www.dspace.cus.ac.in/jspui/handle/1/6541",
+      "languages": [],
+      "language_evidence": "SiDHELA documents regional languages. Publisher summary does not establish a Lepcha or Sikkimese dataset in this collection.",
+      "modality": [
+        "catalogue"
+      ],
+      "access": "unverified",
+      "available_files": "Archive scope verified, target-language downloadable item inventory unverified.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Unknown.",
+      "training_permission": "No target item or training licence verified.",
+      "redistribution_permission": "No target item or redistribution licence verified.",
+      "authentication": "Public catalogue. Collection permissions vary.",
+      "download_instructions": "Contact Centre for Endangered Languages for explicit lep/sip deposit IDs and request permissions.",
+      "linguistic_validation": "Require verified speaker-language identity and consent before labelling.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "bl-lsi",
+      "title": "British Library Linguistic Survey of India recording catalogue",
+      "url": "https://searcharchives.bl.uk/catalog/036-000091073",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Collection metadata names Lepcha. Item-level recording identity and contents remain unverified.",
+      "modality": [
+        "historical speech lead",
+        "catalogue"
+      ],
+      "access": "unverified",
+      "available_files": "Collection description only; no verified Lepcha sound file or transcript linked in reviewed metadata.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "IOR/S/2",
+      "licence": "Unknown.",
+      "training_permission": "No licence or training permission verified.",
+      "redistribution_permission": "No licence or redistribution permission verified.",
+      "authentication": "Collection public; file access unresolved.",
+      "download_instructions": "Ask the Library for Lepcha item numbers, digitization availability, pairing with the printed survey, and written terms.",
+      "linguistic_validation": "Confirm language, historical collection context, recording condition and alignment.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "bhashini",
+      "title": "BHASHINI Build for Lepcha & Bhutia programme",
+      "url": "https://bhashini.gov.in/sahyogi/hackathon/lepcha-bhutia-ai-innovation-programme",
+      "languages": [],
+      "language_evidence": "Official programme names both languages. No project-specific release or supported task model verified via authorised credentials.",
+      "modality": [
+        "programme",
+        "dataset and API lead"
+      ],
+      "access": "unverified",
+      "available_files": "Programme and developer API docs. No approved target data file identified.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Unknown.",
+      "training_permission": "Ask programme for team-specific data terms and allowed tasks.",
+      "redistribution_permission": "Unverified. Obtain exact scope for derived assets and deployment.",
+      "authentication": "Programme approval and ULCA onboarding where applicable. API credentials stay local.",
+      "download_instructions": "Ask programme organisers for approved team resources and release terms. Register on ULCA for official pipeline checks when authorized.",
+      "linguistic_validation": "Verify provider language IDs by task, native-language outputs, and independent holdouts.",
+      "evidence_urls": [
+        "https://bhashini.gov.in/",
+        "https://bhashini-developer-portal.bhashini.co.in/docs/api/pre-requisites-and-onboarding",
+        "https://bhashini-developer-portal.bhashini.co.in/docs/api/pipeline-search-call"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "opus-target-pairs",
+      "title": "OPUS target-language paired corpus search",
+      "url": "https://opus.nlpl.eu/opusapi",
+      "languages": [],
+      "language_evidence": "Lookups lep–en and sip–en returned empty corpora arrays for Moses format. No positive identity established.",
+      "modality": [
+        "parallel-text catalogue"
+      ],
+      "access": "unverified",
+      "available_files": "No file verified in queried pairs and format.",
+      "formats": [],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "Unknown.",
+      "training_permission": "No matching item. Assess per corpus if results change.",
+      "redistribution_permission": "No matching item. Assess per corpus if results change.",
+      "authentication": "Public metadata.",
+      "download_instructions": "Re-run language and pair queries across available formats and alternative identifiers. Verify dataset scope.",
+      "linguistic_validation": "Require upstream identity and expert sentence alignment.",
+      "evidence_urls": [
+        "https://opus.nlpl.eu/opusapi/?source=lep&target=en&preprocessing=moses",
+        "https://opus.nlpl.eu/opusapi/?source=sip&target=en&preprocessing=moses"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "nict-tib1",
+      "title": "OpenSLR NICT-Tib1 Tibetan ASR transfer",
+      "url": "https://openslr.org/158/",
+      "languages": [
+        "bod"
+      ],
+      "language_evidence": "Lhasa Tibetan in publisher card, separate from Bhutia.",
+      "modality": [
+        "transfer speech",
+        "audio-transcript pairs"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Tibetan.zip, WAV, wav.scp, label.txt, collection README.",
+      "formats": [
+        "ZIP",
+        "WAV",
+        "TXT"
+      ],
+      "reported_size": "About 3 GB per OpenSLR.",
+      "verified_size": "Unknown.",
+      "revision": "SLR158",
+      "licence": "CC BY 4.0 for both audio and transcripts.",
+      "training_permission": "Permitted for licensed data with attribution; use only as related-language transfer.",
+      "redistribution_permission": "Permitted under CC BY 4.0 conditions.",
+      "authentication": "None indicated on OpenSLR.",
+      "download_instructions": "Use living mirror links listed on the resource page after transfer budget approval.",
+      "linguistic_validation": "Check Tibetan dialect and validate any transfer gain on a separate sip benchmark.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "openpecha-ocr",
+      "title": "OpenPecha OCR Google Books Tibetan transfer",
+      "url": "https://huggingface.co/datasets/openpecha/OCR-Google_Books",
+      "languages": [
+        "bod"
+      ],
+      "language_evidence": "Card identifies Tibetan text; shared script does not identify Bhutia.",
+      "modality": [
+        "transfer OCR images",
+        "line text"
+      ],
+      "access": "permission-required",
+      "available_files": "Card describes image/text pairs derived from Google Books scans. Exact shard inventory not retained.",
+      "formats": [
+        "image/text dataset"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "ODC-By for the database on the card; underlying images and source works require separate rights review.",
+      "training_permission": "Conditional on each source work and scan rights.",
+      "redistribution_permission": "Unverified for underlying image/text payloads.",
+      "authentication": "Public card. Confirm source-level rights.",
+      "download_instructions": "Ask maintainers for an item-level manifest then prefer a bounded approved subset.",
+      "linguistic_validation": "Check typeface, Tibetan text and any Tibetan-to-Bhutia transfer effect on distinct target examples.",
+      "evidence_urls": [
+        "https://huggingface.co/datasets/openpecha/OCR-Google_Books/blob/main/README.md"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "dzo-synthetic-asr",
+      "title": "Dzongkha ASR synthetic transfer lead",
+      "url": "https://huggingface.co/datasets/Jyoti-77/dzongkha-asr",
+      "languages": [
+        "dzo"
+      ],
+      "language_evidence": "Card identifies Dzongkha text and MMS synthetic audio.",
+      "modality": [
+        "synthetic transfer speech",
+        "audio-transcript pairs"
+      ],
+      "access": "restricted",
+      "available_files": "data/train-00000-of-00002.parquet and data/train-00001-of-00002.parquet.",
+      "formats": [
+        "Parquet"
+      ],
+      "reported_size": "609 rows and 767 MB displayed.",
+      "verified_size": "766,947,838 bytes in public Hub tree metadata.",
+      "revision": "main at check",
+      "licence": "Other. Card describes upstream scripture rights, MMS terms and research/education intent.",
+      "training_permission": "Conditional on upstream licences and intended use. Lower priority than authentic resources.",
+      "redistribution_permission": "No unconditional permission found.",
+      "authentication": "Public card and tree metadata.",
+      "download_instructions": "Keep deferred pending upstream rights. Use exact bounded shards if a transfer experiment is later approved.",
+      "linguistic_validation": "Check native orthography and synthetic artefacts. Exclude from target data and human-speech benchmark.",
+      "evidence_urls": [
+        "https://huggingface.co/api/datasets/Jyoti-77/dzongkha-asr/tree/main/data",
+        "https://huggingface.co/facebook/mms-tts-dzo"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "dzo-flores",
+      "title": "FLORES-200 Dzongkha–English transfer evaluation",
+      "url": "https://huggingface.co/datasets/facebook/flores",
+      "languages": [
+        "dzo",
+        "eng"
+      ],
+      "language_evidence": "Official FLORES-200 list identifies dzo_Tibt and eng_Latn.",
+      "modality": [
+        "parallel-text benchmark",
+        "transfer evaluation"
+      ],
+      "access": "gated",
+      "available_files": "Publisher lists bilingual English configs and dev/devtest data; packed locale file lengths not inspected.",
+      "formats": [
+        "UTF-8 text",
+        "dataset configs"
+      ],
+      "reported_size": "Exact selected configuration size unknown.",
+      "verified_size": "Unknown.",
+      "revision": "FLORES-200",
+      "licence": "CC BY-SA 4.0 per FLORES-200 Hub card; observe access terms.",
+      "training_permission": "Reserve as benchmark in this project. Do not feed dev/devtest to training.",
+      "redistribution_permission": "Conditional under attribution/share-alike and access conditions.",
+      "authentication": "HF sign-in and acceptance of dataset terms.",
+      "download_instructions": "Request Hub access and use the Dzongkha–English config only for transfer evaluation.",
+      "linguistic_validation": "Validate tokenizer and domain independently. Do not score it as sip or lep.",
+      "evidence_urls": [
+        "https://github.com/facebookresearch/flores/tree/main/flores200"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "dzo-govtech",
+      "title": "Bhutan Dzongkha–English parallel corpus research lead",
+      "url": "https://publication.cst.edu.bt/index.php/zm/article/download/202/170",
+      "languages": [
+        "dzo",
+        "eng"
+      ],
+      "language_evidence": "Dzongkha–English pair explicitly named in paper.",
+      "modality": [
+        "parallel-text transfer",
+        "speech transfer"
+      ],
+      "access": "unverified",
+      "available_files": "Paper reports resources. Public files for this release not verified.",
+      "formats": [
+        "PDF paper; target dataset files unknown"
+      ],
+      "reported_size": "Paper reports 419,731 Dzongkha–English pairs, 7,385 Dzongkha ASR pairs and 1,530 Dzongkha TTS pairs.",
+      "verified_size": "Unknown.",
+      "revision": "Unknown.",
+      "licence": "No dataset licence identified.",
+      "training_permission": "Ask authors and GovTech for rights and separate consent scope.",
+      "redistribution_permission": "No dataset redistribution licence confirmed.",
+      "authentication": "Paper public, corpus release unverified.",
+      "download_instructions": "Ask authors for release identifier, stable files and terms. Avoid substituting similarly named Hub corpora.",
+      "linguistic_validation": "Validate alignment, native labels, speaker provenance and distinct train/test partitions.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "openslr-nepali",
+      "title": "OpenSLR 54 Nepali ASR transfer",
+      "url": "https://openslr.org/54/",
+      "languages": [
+        "nep"
+      ],
+      "language_evidence": "Publisher states Nepali. Regional acoustic pipeline comparison only.",
+      "modality": [
+        "transfer speech",
+        "audio-transcript pairs"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "utt_spk_text.tsv, asr_nepali_*.zip and licence from listed mirrors.",
+      "formats": [
+        "TSV",
+        "ZIP"
+      ],
+      "reported_size": "About 157,000 utterances. Individual archive sizes shown by mirror.",
+      "verified_size": "Unknown.",
+      "revision": "SLR54",
+      "licence": "CC BY-SA 4.0 per publisher.",
+      "training_permission": "Permitted for covered audio/text subject to licence conditions. Review separately before derivative releases.",
+      "redistribution_permission": "Subject to attribution and share-alike for covered adaptations.",
+      "authentication": "None indicated.",
+      "download_instructions": "Prefer the listed metadata TSV or small local sample following approval. Defer bulk archive download.",
+      "linguistic_validation": "Confirm effect on target ASR independently. Never count Nepali labels as Lepcha or Bhutia.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "eap281",
+      "title": "British Library EAP281 Lepcha manuscripts",
+      "url": "https://eap.bl.uk/project/EAP281",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Project specifically preserves Lepcha manuscripts. Verify language per page where documents mix languages.",
+      "modality": [
+        "scanned documents",
+        "handwritten OCR lead"
+      ],
+      "access": "permission-required",
+      "available_files": "EAP281/1 finding aid indexes 23 manuscripts represented by 1,857 TIFF images. Public viewing links and image access vary by item.",
+      "formats": [
+        "TIFF (preservation inventory)"
+      ],
+      "reported_size": "1,857 images for EAP281/1 only.",
+      "verified_size": "Catalogue count observed; item byte lengths and delivery formats not verified.",
+      "revision": "EAP281; collection EAP281/1",
+      "licence": "EAP general terms distinguish in-copyright and public-domain materials. No blanket training grant inferred.",
+      "training_permission": "Ask Library and custodians for image-level ML and cultural-use clearance.",
+      "redistribution_permission": "Request grant for source images and derived annotations. Follow original rights and consent.",
+      "authentication": "Public item metadata; asset scope unresolved.",
+      "download_instructions": "Select one manuscript ID, open its catalogue record, then request reuse and the approved delivery route from the archive.",
+      "linguistic_validation": "Use manuscript specialists. Group all pages by manuscript, retain layout and confirm text against scans.",
+      "evidence_urls": [
+        "https://searcharchives.bl.uk/catalog/032-002706269",
+        "https://www.bl.uk/terms"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "wiki-lepcha",
+      "title": "Wikimedia Incubator Lepcha project",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/lep",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Project listed under lep. Community content requires per-page language screening.",
+      "modality": [
+        "monolingual web text"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "Public wiki pages. No per-language packaged corpus or revision list retained.",
+      "formats": [
+        "HTML",
+        "MediaWiki wikitext"
+      ],
+      "reported_size": "No project-wide page count or byte total verified.",
+      "verified_size": "Unknown.",
+      "revision": "Per-page revisions",
+      "licence": "Wikimedia contributor text generally CC BY-SA 4.0; imports and media may differ.",
+      "training_permission": "Conditional on revision-level attribution, import checks and downstream obligations.",
+      "redistribution_permission": "Conditional under applicable share-alike and attribution rules.",
+      "authentication": "None for public reading.",
+      "download_instructions": "Use MediaWiki API for scoped Wp/lep page/revision listing, then retrieve approved page text only.",
+      "linguistic_validation": "Filter templates, navigation, copied text and multilingual pages; check real Lepcha fluency and script.",
+      "evidence_urls": [
+        "https://incubator.wikimedia.org/wiki/Template:Tests/wp",
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "covid-mythbusters",
+      "title": "ICU COVID-19 Mythbusters parallel translations",
+      "url": "https://db.covid-no-mb.org/",
+      "languages": [
+        "lep",
+        "sip",
+        "eng"
+      ],
+      "language_evidence": "ICU project credits identify Lepcha and Drenjongke translators. LREC paper identifies the English originals and translation database.",
+      "modality": [
+        "parallel-text lead",
+        "translated educational documents"
+      ],
+      "access": "unavailable",
+      "available_files": "Paper describes a text database and project announcements describe images/PDFs. The pinned GitHub tree contains only README.md and LICENSE. Both publisher domains failed DNS resolution during this check.",
+      "formats": [
+        "text database (historical)",
+        "PDF and image (historical project description)"
+      ],
+      "reported_size": "Paper reports translations in 115 languages with English originals. Target pair counts unknown.",
+      "verified_size": "No target-language asset byte counts verified.",
+      "revision": "Repository documentation at 69859ad8c9be354d972cb482e6839f8de762aee4",
+      "licence": "GitHub GPL-3.0 covers repository materials. Readme cites CC BY-NC-SA 3.0 IGO for underlying WHO source. Translation-specific terms and rights must be confirmed.",
+      "training_permission": "Ask maintainers for a noncommercial scoped export and explicit ML terms. Consider for translation research only after rights and domain review.",
+      "redistribution_permission": "Unverified for target translations. Obtain permission and preserve underlying attribution and share-alike conditions where applicable.",
+      "authentication": "Repository public. Database host did not resolve.",
+      "download_instructions": "Contact ICU Linguistics Lab via the corresponding authors for the Lepcha, Drenjongke and English records, exact version, stable prompt IDs and rights terms.",
+      "linguistic_validation": "Check sentence-level alignment, independent reviewer language identity, accurate script and domain coverage. Do not use historical medical text as citizen advice.",
+      "evidence_urls": [
+        "https://aclanthology.org/2022.lrec-1.326/",
+        "https://github.com/seunghunjlee/covidnomb/tree/69859ad8c9be354d972cb482e6839f8de762aee4",
+        "https://sites.google.com/info.icu.ac.jp/linglab/projects/covid19"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "wiki-sikkimese",
+      "title": "Wikimedia Incubator Sikkimese project",
+      "url": "https://incubator.wikimedia.org/wiki/Wp/sip",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Project is listed under ISO sip. The API listing alone does not verify that pages contain usable Sikkimese prose.",
+      "modality": [
+        "monolingual web text lead"
+      ],
+      "access": "unverified",
+      "available_files": "Two main-namespace page titles with prefix Wp/sip/ appeared in the API response. No packaged corpus or content review.",
+      "formats": [
+        "HTML",
+        "MediaWiki wikitext"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "Two listed titles by prefix in a single metadata response. Content bytes unknown.",
+      "revision": "Per-page revisions",
+      "licence": "Wikimedia contributor text generally CC BY-SA 4.0. Check imported text and media separately.",
+      "training_permission": "Conditional on finding linguistically suitable covered text and preserving source attribution.",
+      "redistribution_permission": "Conditional under applicable share-alike and attribution terms.",
+      "authentication": "None for public metadata.",
+      "download_instructions": "Review the two listed pages and revision metadata through MediaWiki. Consider only native prose if confirmed.",
+      "linguistic_validation": "Exclude project navigation and templates. Check actual Sikkimese language, script and contribution history.",
+      "evidence_urls": [
+        "https://incubator.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Wp%2Fsip%2F&aplimit=10&format=json",
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      ],
+      "checked_on": "2026-12-30"
+    }
+  ]
+}

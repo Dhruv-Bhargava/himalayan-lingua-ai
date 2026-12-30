@@ -1,0 +1,29 @@
+[project]
+name = "himalayan-lingua-ai"
+version = "0.0.1"
+description = "CPU-first foundation for Himalayan Lingua AI"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fastapi>=0.170.3,<0.171",
+    "uvicorn>=0.34,<1",
+    "python-dotenv>=1,<2",
+    "httpx>=0.28,<0.29",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.11,<1",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+extend-exclude = [".uv-cache"]
