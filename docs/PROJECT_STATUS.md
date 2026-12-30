@@ -1,6 +1,17 @@
 # Project status
 
-Phase 01 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Phase 02 requires user approval.
+Phase 02 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 02 acceptance
+
+- [x] Built the acquisition CLI with file-level approval checks, bounded streaming, resume, retries, throttling, safe extraction, and integrity verification.
+- [x] Acquired two ASJP comparative wordlists and one historical OCR text derivative. Local receipts and read-only raw files are ignored by Git.
+- [x] Verified three payloads by file size and SHA-256. The Internet Archive derivative also matched the published MD5.
+- [x] Inspected BhartiOCR metadata and selected one Lepcha-only shard. Access and item rights remain pending.
+- [x] Added a tagged Tibetan OCR transfer candidate and documented the exact academic speech permission steps.
+- [x] All 28 tests passed along with Ruff lint and format checks and uv lock verification.
+
+See the [acquisition guide and verified receipts summary](DATA_ACQUISITION.md).
 
 ## Phase 01 acceptance
 
@@ -25,4 +36,4 @@ The [source verification report](../research/SOURCE_VERIFICATION.md) explains ev
 
 ## Open dependencies for later phases
 
-The workspace contains zero local datasets and has no native-speaker evaluation, installed target checkpoint, or project-measured model score. Acquisition depends on item-level rights and access evidence. Benchmark construction depends on expert review. BhartiOCR requires a Hugging Face request. PhoPhoNO/ICULD, IPR, corpus authors and community custodians may require requests for specific reuse rights. BHASHINI requires onboarding and language/task checks in its integration phase.
+The three local files remain unreviewed. The dictionary OCR has no Lepcha Unicode text. The project has no native-speaker evaluation, installed target checkpoint, or project-measured model score. BhartiOCR requires a Hugging Face request and item rights. PhoPhoNO/ICULD, IPR, corpus authors and community custodians may require requests for specific reuse rights. BHASHINI requires onboarding and language/task checks in its integration phase.

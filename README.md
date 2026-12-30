@@ -2,7 +2,7 @@
 
 Himalayan Lingua AI is a community-driven language technology project for Lepcha and Bhutia. LinguaData Engine will manage governed data acquisition and curation. Himalayan Sahayak will provide citizen-facing language tools.
 
-Phase 01 adds a reviewed source registry and a metadata-only discovery CLI. The local FastAPI application from Phase 00 remains available. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
+Phase 02 adds verified, rights-aware dataset acquisition to the source registry and local API. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
 
 ## Discover sources
 
@@ -13,6 +13,16 @@ uv run --locked python -m lingua_data.discovery search --provider github --query
 ```
 
 See [source verification](research/SOURCE_VERIFICATION.md) and the [acquisition plan](research/DATA_ACQUISITION_PLAN.md) for source evidence, rights and next steps.
+
+## Acquire approved resources
+
+```powershell
+uv run --locked python -m lingua_data.acquisition preview asjp-lepcha-wordlist
+uv run --locked python -m lingua_data.acquisition download asjp-lepcha-wordlist
+uv run --locked python -m lingua_data.acquisition check asjp-lepcha-wordlist
+```
+
+See the [acquisition guide](docs/DATA_ACQUISITION.md) for resume, extraction, receipts, and approval instructions.
 
 ## Run locally
 

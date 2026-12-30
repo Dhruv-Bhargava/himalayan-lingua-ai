@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "asjp-lepcha-wordlist",
+      "source_id": "asjp-lepcha",
+      "filename": "LEPCHA.txt",
+      "format": "txt",
+      "revision": "ASJP public export observed 2026-12-30",
+      "languages": [
+        "lep"
+      ],
+      "origin": "authentic",
+      "url": "https://asjp.clld.org/languages/LEPCHA.txt",
+      "expected_bytes": 799,
+      "approved": true,
+      "licence": "CC BY 4.0",
+      "rights_evidence": "ASJP identifies lep and publishes the individual wordlist under CC BY 4.0 at https://asjp.clld.org/languages/LEPCHA. Cite ASJP and preserve attribution.",
+      "training": "allowed",
+      "redistribution": "allowed"
+    },
+    {
+      "id": "asjp-sikkimese-wordlist",
+      "source_id": "asjp-sikkimese",
+      "filename": "SIKKIMESE.txt",
+      "format": "txt",
+      "revision": "ASJP public export observed 2026-12-30",
+      "languages": [
+        "sip"
+      ],
+      "origin": "authentic",
+      "url": "https://asjp.clld.org/languages/SIKKIMESE.txt",
+      "expected_bytes": 683,
+      "approved": true,
+      "licence": "CC BY 4.0",
+      "rights_evidence": "ASJP identifies sip and publishes the individual wordlist under CC BY 4.0 at https://asjp.clld.org/languages/SIKKIMESE. Cite ASJP and underlying named source.",
+      "training": "allowed",
+      "redistribution": "allowed"
+    },
+    {
+      "id": "bhartiocr-lep-pilot",
+      "source_id": "bhartiocr-lep",
+      "filename": "lep_train_00005.tar",
+      "format": "tar",
+      "revision": "d2d83c6657179b8a957c723d151c6c8dfbc0b642",
+      "languages": [
+        "lep"
+      ],
+      "origin": "synthetic",
+      "hf_repo": "broadintelligencelabs/BhartiOCR",
+      "hf_path": "data/lepcha/lep_train_00005.tar",
+      "expected_bytes": 40499200,
+      "approved": false,
+      "licence": "Hub licence other; upstream rights unresolved",
+      "rights_evidence": "Pending item-specific permissions for text, images, fonts and labels plus Hugging Face access approval.",
+      "training": "review-required",
+      "redistribution": "review-required"
+    },
+    {
+      "id": "mainwaring-lepcha-ocr-text",
+      "source_id": "mainwaring-1898",
+      "filename": "cu31924023194198_djvu.txt",
+      "format": "txt",
+      "revision": "1898 edition; Internet Archive cu31924023194198 DjVuTXT derivative",
+      "languages": [
+        "lep",
+        "eng"
+      ],
+      "origin": "machine-derived",
+      "url": "https://archive.org/download/cu31924023194198/cu31924023194198_djvu.txt",
+      "expected_bytes": 2295592,
+      "expected_md5": "47f72d15c82cf2fbb6e1e5782e210487",
+      "approved": true,
+      "licence": "Public domain source edition and mechanical OCR for local review",
+      "rights_evidence": "Cornell digitization of the 1898 edition, with a public-domain scan acknowledgement at https://commons.wikimedia.org/wiki/File:Dictionary_of_the_Lepcha-language_(IA_cu31924023194198).pdf. Published 1898; the authors died in 1893 and 1935. Indian copyright term evidence: https://copyright.gov.in/Copyright_Act_1957/chapter_v.html. Exact derivative and checksum at https://archive.org/metadata/cu31924023194198. Approval covers local examination of the text derivative.",
+      "training": "review-required",
+      "redistribution": "review-required"
+    },
+    {
+      "id": "meta-sip-train-pilot",
+      "source_id": "meta-sikkimese",
+      "filename": "train-00001-of-00002.parquet",
+      "format": "parquet",
+      "revision": "8648ba8946377697b427ae952076e49fc0e5e44d",
+      "languages": [
+        "sip"
+      ],
+      "origin": "authentic",
+      "hf_repo": "facebook/omnilingual-asr-corpus",
+      "hf_path": "data/sip_Tibt/train-00001-of-00002.parquet",
+      "expected_bytes": 316342932,
+      "expected_sha256": "cf1557a4f2d0c6eea5764f40eef8846a43a6b571ed4ef1a64a373a68939ce365",
+      "approved": false,
+      "licence": "CC BY 4.0",
+      "rights_evidence": "https://huggingface.co/datasets/facebook/omnilingual-asr-corpus. Pending consent review for proposed use and separate large-transfer authorization.",
+      "training": "review-required",
+      "redistribution": "review-required"
+    },
+    {
+      "id": "icu-drenjongke-pos",
+      "source_id": "icu-pos",
+      "filename": "DrenjongkeCorpus.tsv",
+      "format": "tsv",
+      "revision": "6e722f2f7c673bee48aa980540b1c151ddfe5727",
+      "languages": [
+        "sip"
+      ],
+      "origin": "authentic",
+      "url": "https://raw.githubusercontent.com/ICULingLab/drenjongke/6e722f2f7c673bee48aa980540b1c151ddfe5727/DrenjongkeCorpus.tsv",
+      "expected_bytes": 122563,
+      "approved": false,
+      "licence": "GPL-3.0 repository; embedded text scope unresolved",
+      "rights_evidence": "https://github.com/ICULingLab/drenjongke/tree/6e722f2f7c673bee48aa980540b1c151ddfe5727. Pending upstream source text review.",
+      "training": "review-required",
+      "redistribution": "review-required"
+    },
+    {
+      "id": "stok-tibetan-transfer",
+      "source_id": "openpecha-stok",
+      "filename": "train-00000-of-00001.parquet",
+      "format": "parquet",
+      "revision": "351ece9480d8eafbbc7dff12f6398dee2d93f576",
+      "languages": [
+        "bod"
+      ],
+      "origin": "authentic",
+      "hf_repo": "openpecha/stok",
+      "hf_path": "data/train-00000-of-00001.parquet",
+      "expected_bytes": 265161796,
+      "approved": false,
+      "licence": "CC0-1.0 per publisher",
+      "rights_evidence": "https://huggingface.co/datasets/openpecha/stok. Pending transfer rationale and large-download authorization.",
+      "training": "review-required",
+      "redistribution": "allowed"
+    }
+  ]
+}

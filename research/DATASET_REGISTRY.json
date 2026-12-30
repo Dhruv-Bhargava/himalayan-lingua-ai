@@ -87,15 +87,17 @@
         "JSON"
       ],
       "reported_size": "Single comparative wordlist.",
-      "verified_size": "Unknown. No asset body fetched.",
-      "revision": "Unknown.",
+      "verified_size": "799 bytes for LEPCHA.txt in the verified Phase 02 acquisition.",
+      "revision": "ASJP public export observed 2026-12-30",
       "licence": "CC BY 4.0 per ASJP.",
       "training_permission": "Permitted for covered data subject to attribution and applicable item rights.",
       "redistribution_permission": "Permitted under CC BY 4.0 with attribution.",
       "authentication": "None indicated.",
       "download_instructions": "Use the individual wordlist download menu. Avoid the entire multilingual dump.",
       "linguistic_validation": "Check phonetic notation against dialect and modern spelling. Collect verified native-script forms and audio independently.",
-      "evidence_urls": [],
+      "evidence_urls": [
+        "https://asjp.clld.org/languages/LEPCHA.txt"
+      ],
       "checked_on": "2026-12-30"
     },
     {
@@ -117,15 +119,17 @@
         "JSON"
       ],
       "reported_size": "Single comparative wordlist.",
-      "verified_size": "Unknown.",
-      "revision": "Unknown.",
+      "verified_size": "683 bytes for SIKKIMESE.txt in the verified Phase 02 acquisition.",
+      "revision": "ASJP public export observed 2026-12-30",
       "licence": "CC BY 4.0 per ASJP.",
       "training_permission": "Permitted for covered data subject to attribution and applicable item rights.",
       "redistribution_permission": "Permitted under CC BY 4.0 with attribution.",
       "authentication": "None indicated.",
       "download_instructions": "Open the single-language wordlist and select its export.",
       "linguistic_validation": "Have reviewers map notation to Sikkimese dialect and orthography before lexicon promotion.",
-      "evidence_urls": [],
+      "evidence_urls": [
+        "https://asjp.clld.org/languages/SIKKIMESE.txt"
+      ],
       "checked_on": "2026-12-30"
     },
     {
@@ -1103,6 +1107,38 @@
       "evidence_urls": [
         "https://incubator.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Wp%2Fsip%2F&aplimit=10&format=json",
         "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "openpecha-stok",
+      "title": "OpenPecha Stok Tibetan handwritten OCR transfer corpus",
+      "url": "https://huggingface.co/datasets/openpecha/stok",
+      "languages": [
+        "bod"
+      ],
+      "language_evidence": "Publisher identifies Tibetan Unicode transcriptions of Stog Palace Kangyur manuscript scans. This is Tibetan (bod, Tibt).",
+      "modality": [
+        "transfer OCR images",
+        "line text"
+      ],
+      "access": "immediately downloadable",
+      "available_files": "data/train-00000-of-00001.parquet and subset_info.json at the pinned Hub revision.",
+      "formats": [
+        "Parquet",
+        "JSON"
+      ],
+      "reported_size": "Single training Parquet in Hub metadata.",
+      "verified_size": "265,161,796 bytes for the Parquet per pinned Hub tree metadata. Payload not fetched.",
+      "revision": "351ece9480d8eafbbc7dff12f6398dee2d93f576",
+      "licence": "CC0-1.0 per publisher; attribution requested to OpenPecha and BDRC.",
+      "training_permission": "Publisher permits reuse. Verify artifact and intended transfer experiment before adopting.",
+      "redistribution_permission": "Publisher marks the dataset CC0-1.0. Retain source attribution.",
+      "authentication": "Public Hub metadata, gated=false.",
+      "download_instructions": "Pin the published revision and request large-download approval before acquiring. Use the viewer for initial inspection.",
+      "linguistic_validation": "Evaluate script transfer on separate, native-reviewed Bhutia pages. Never use Tibetan transcriptions as Bhutia labels.",
+      "evidence_urls": [
+        "https://huggingface.co/api/datasets/openpecha/stok/tree/351ece9480d8eafbbc7dff12f6398dee2d93f576/data"
       ],
       "checked_on": "2026-12-30"
     }
