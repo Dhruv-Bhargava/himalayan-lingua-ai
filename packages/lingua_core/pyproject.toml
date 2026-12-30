@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lingua-core"
+version = "0.1.0"
+description = "Unicode and linguistic data utilities for Himalayan Lingua AI"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fonttools>=4.61.1,<5",
+    "pydantic>=2.12,<3",
+    "regex==2025.11.3",
+    "unicodedata2==17.0.0",
+]
+
+[project.optional-dependencies]
+qa = ["freetype-py>=2.5,<3", "pillow>=12,<13", "tokenizers>=0.22,<0.24", "uharfbuzz>=0.52,<1"]
+
+[project.scripts]
+lingua-core = "lingua_core.cli:main"

@@ -1,6 +1,15 @@
 # Project status
 
-Phase 02 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 03 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 03 acceptance
+
+- [x] Added the reusable `lingua-core` package and bounded CLI for original text, NFC, script and grapheme handling, vocabulary, statistics, lexicon schemas and configurable transliteration.
+- [x] Passed Unicode 17.0.0 normalization and grapheme conformance tests.
+- [x] Verified Noto Lepcha and Tibetan rendering and candidate tokenizer coverage on explicitly labelled engineering fixtures.
+- [x] Processed both acquired ASJP wordlists as comparative notation. Native-authored records remain a data dependency.
+
+See the [linguistic engine guide](LINGUISTIC_ENGINE.md) for commands, observed QA results, and speaker-review requirements.
 
 ## Phase 02 acceptance
 

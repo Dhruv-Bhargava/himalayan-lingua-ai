@@ -2,7 +2,16 @@
 
 Himalayan Lingua AI is a community-driven language technology project for Lepcha and Bhutia. LinguaData Engine will manage governed data acquisition and curation. Himalayan Sahayak will provide citizen-facing language tools.
 
-Phase 02 adds verified, rights-aware dataset acquisition to the source registry and local API. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
+Phase 03 adds a native-script processing package to the acquisition engine, source registry, and local API. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
+
+## Process native-script text
+
+```powershell
+uv run --locked lingua-core inspect tests/fixtures/lingua_native.jsonl --format jsonl --graphemes
+uv run --locked lingua-core vocab tests/fixtures/lingua_native.jsonl --format jsonl
+```
+
+See the [linguistic engine guide](docs/LINGUISTIC_ENGINE.md) for API behavior, script and tokenizer checks, and reproducible font QA.
 
 ## Discover sources
 

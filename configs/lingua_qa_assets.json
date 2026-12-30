@@ -1,0 +1,52 @@
+{
+  "fonts/lepcha/NotoSansLepcha-Regular.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosanslepcha/NotoSansLepcha-Regular.ttf",
+    "bytes": 76440,
+    "sha256": "9624931ae8f9a8a2a45233e5486fac1a80f333a0b3a25f84d0e2484363914f84"
+  },
+  "fonts/lepcha/OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosanslepcha/OFL.txt",
+    "bytes": 4382,
+    "sha256": "d6a4fe388105d6738b6f56eae2b43368a58e6191d5d62d9e9440b38b4d32547f"
+  },
+  "fonts/tibetan/NotoSerifTibetan.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoseriftibetan/NotoSerifTibetan%5Bwght%5D.ttf",
+    "bytes": 2063504,
+    "sha256": "060ec022b04c306de3f58d051fb0e1cf81a5b610c5910fbfc43bba154c057cda"
+  },
+  "fonts/tibetan/OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notoseriftibetan/OFL.txt",
+    "bytes": 4383,
+    "sha256": "0077789fc3cb20f358278ba4c6437eb14ade97d4d3e3281eaa42853efcd9dc8b"
+  },
+  "trocr/vocab.json": {
+    "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/vocab.json",
+    "bytes": 898822,
+    "sha256": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+  },
+  "trocr/merges.txt": {
+    "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/merges.txt",
+    "bytes": 456318,
+    "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+  },
+  "trocr/tokenizer_config.json": {
+    "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/tokenizer_config.json",
+    "bytes": 1118,
+    "sha256": "5a1356884c6ae736a621841535264ba7c5bebd52f169258add2c48fcbb32d50a"
+  },
+  "byt5/tokenizer_config.json": {
+    "url": "https://huggingface.co/google/byt5-small/resolve/68377bdc18a2ffec8a0533fef03b1c513a4dd49d/tokenizer_config.json",
+    "bytes": 2593,
+    "sha256": "3b791189b080dc37ab27ebd5cba352720ff150146217f93da1612ee8f41a846e"
+  },
+  "ucd/GraphemeBreakTest.txt": {
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/auxiliary/GraphemeBreakTest.txt",
+    "bytes": 126570,
+    "sha256": "e2d134d2c52919bace503ebb6a551c1855fe1a1faec18478c78fff254a1793ec"
+  },
+  "ucd/NormalizationTest.txt": {
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/NormalizationTest.txt",
+    "bytes": 2827429,
+    "sha256": "5019ffd530751a741900c849c0e010332f142a3612234639bd200b82138a87db"
+  }
+}

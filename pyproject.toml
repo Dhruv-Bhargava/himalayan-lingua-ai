@@ -9,16 +9,21 @@ dependencies = [
     "uvicorn>=0.34,<1",
     "python-dotenv>=1,<2",
     "httpx>=0.28,<0.29",
+    "lingua-core",
 ]
 
 [dependency-groups]
 dev = [
+    "lingua-core[qa]",
     "pytest>=8,<10",
     "ruff>=0.11,<1",
 ]
 
 [tool.uv]
 package = false
+
+[tool.uv.sources]
+lingua-core = { path = "packages/lingua_core", editable = true }
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
