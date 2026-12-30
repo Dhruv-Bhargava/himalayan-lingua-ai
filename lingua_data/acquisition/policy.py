@@ -22,6 +22,8 @@ FORMATS = {
     "jsonl",
     "xml",
     "parquet",
+    "html",
+    "htm",
     "zip",
     "tar",
     "tar.gz",

@@ -13,7 +13,13 @@ dependencies = [
 ]
 
 [dependency-groups]
+corpus = [
+    "beautifulsoup4>=4.13,<5",
+    "pdfplumber>=0.11,<0.12",
+    "pyarrow>=19,<28",
+]
 dev = [
+    { include-group = "corpus" },
     "lingua-core[qa]",
     "pytest>=8,<10",
     "ruff>=0.11,<1",

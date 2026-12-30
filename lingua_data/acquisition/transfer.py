@@ -189,7 +189,8 @@ class TransferClient:
                 raise AcquisitionError(
                     "Server did not honor identity transfer encoding"
                 )
-            if "html" in response.headers.get("Content-Type", "").lower():
+            html_type = "html" in response.headers.get("Content-Type", "").lower()
+            if html_type and asset.format not in {"html", "htm"}:
                 raise AcquisitionError(
                     "Server returned an HTML page instead of the approved file"
                 )

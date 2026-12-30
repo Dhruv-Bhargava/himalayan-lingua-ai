@@ -1,6 +1,16 @@
 # Project status
 
-Phase 03 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 04 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 04 acceptance
+
+- [x] Implemented page and record extraction, Unicode and language checks, bounded deduplication, and review queues.
+- [x] Reverified and audited all three approved Phase 02 files.
+- [x] Wrote and cross-checked separate JSONL and Parquet manifests for Lepcha and Bhutia. Each has zero eligible rows.
+- [x] Published a local source quality report and vocabulary inventories. Flagged the historical OCR derivative for native OCR or manual transcription from source images.
+- [x] Tested populated exports, language conflicts, text-bearing and scanned PDF pages, structured input, and HTML extraction. All 54 tests and Ruff checks passed.
+
+See the [corpus construction guide](MONOLINGUAL_CORPUS.md) for settings, quality findings, and ingestion requirements.
 
 ## Phase 03 acceptance
 

@@ -8,6 +8,8 @@ Each phase requires approval before it begins.
 | 01 | Internet linguistic resource discovery. Publish the rights-aware registry, verification reports, acquisition plan and metadata CLI. |
 | 02 | Automated dataset acquisition with rights checks, integrity-verified raw storage and a small verified target-language pilot. |
 | 03 | Build the native linguistic core, bounded batch tools, Unicode conformance, rendering checks and tokenizer coverage probes. |
-| 04 | Adapt and compare ASR, MT, OCR and TTS independently where rights, data, consent and compute permit. |
+| 04 | Construct audited monolingual corpora from approved acquisitions with extraction, language verification, deduplication, review, and JSONL/Parquet exports. |
 | 05 | Integrate approved models, community review and active learning with versioned exports and regression reporting. |
 | 06 | Deliver Himalayan Sahayak and validate BHASHINI options, demo reliability and measured results. |
+
+Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.

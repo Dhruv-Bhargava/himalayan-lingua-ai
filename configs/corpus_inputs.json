@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "inputs": [
+    {
+      "asset_id": "asjp-lepcha-wordlist",
+      "mode": "reference",
+      "language": "lep",
+      "language_evidence": "ASJP labelled this comparative wordlist with ISO 639-3 lep."
+    },
+    {
+      "asset_id": "asjp-sikkimese-wordlist",
+      "mode": "reference",
+      "language": "sip",
+      "language_evidence": "ASJP labelled this comparative wordlist with ISO 639-3 sip."
+    },
+    {
+      "asset_id": "mainwaring-lepcha-ocr-text",
+      "mode": "diagnostic",
+      "language": "lep",
+      "language_evidence": "The catalogue identifies a bilingual historical Lepcha dictionary. The acquired file is a machine-derived OCR rendition with clearance for local examination."
+    }
+  ]
+}
