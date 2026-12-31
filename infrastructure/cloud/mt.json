@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "task": "mt",
+  "language": "lep",
+  "target_language": "eng",
+  "model": "auto",
+  "precision": "auto"
+}

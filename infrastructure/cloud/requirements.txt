@@ -1,0 +1,8 @@
+# The provider's CUDA-enabled PyTorch is verified and recorded separately.
+pydantic==2.14.4
+httpx==0.28.1
+pillow==12.3.0
+pypdfium2==5.16.1
+regex==2025.11.3
+sacrebleu==2.5.1
+safetensors==0.6.2

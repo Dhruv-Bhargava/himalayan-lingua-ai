@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "task": "tts",
+  "language": "lep",
+  "model": "auto",
+  "precision": "auto"
+}

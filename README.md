@@ -16,6 +16,7 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | OCR datasets | Generate synthetic word and line samples with pinned Noto fonts, audit an authorized Lepcha shard, and annotate authentic evaluation pages. | [OCR dataset guide](docs/OCR_DATASET.md) |
 | Community collection | Record or upload consented language material, collect independent reviews, and export approved records with provenance. | [Community workspace](docs/COMMUNITY_COLLECTION.md) |
 | Dataset readiness | Audit rights and review evidence, group related records, freeze evaluation manifests, and version private local and cloud-ready subsets with DVC. | [Dataset readiness guide](docs/DATASET_READINESS.md) |
+| Cloud training infrastructure | Verify approved datasets and CUDA, run checkpointed experiments, and export private model artifacts in Kaggle or Colab. | [Cloud training guide](docs/CLOUD_TRAINING_GUIDE.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status

@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "task": "asr",
+  "language": "lep",
+  "model": "auto",
+  "precision": "auto"
+}

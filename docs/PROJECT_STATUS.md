@@ -1,6 +1,17 @@
 # Project status
 
-Phase 09 validation and versioning are implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 10 cloud training infrastructure is implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 10 acceptance
+
+- [x] Added shared task configs, a notebook setup script, CUDA and precision probing, model profiles, adaptive micro-batching, and provider-specific secret access.
+- [x] Added verified private dataset bundles and mounting, checkpoint recovery, run logging, held-out evaluation, and private model export in Python modules.
+- [x] Added separate OCR, ASR, MT and TTS notebook wrappers for Kaggle and Colab.
+- [x] Ran all four engineering CPU smokes. Each processed 11 fixture examples across three optimizer updates, resumed from a saved checkpoint, and evaluated four fixture examples.
+- [x] Confirmed that the verified Phase 09 release fails cloud packaging because it has zero eligible rows.
+- [ ] Actual CUDA training and evaluation require a ready cloud data subset and an authorized GPU runtime. No GPU session or full local training was launched.
+
+See the [cloud training guide](CLOUD_TRAINING_GUIDE.md) for setup, recovery, and download instructions.
 
 ## Phase 09 acceptance
 
