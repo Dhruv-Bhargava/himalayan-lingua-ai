@@ -13,6 +13,10 @@ dependencies = [
 ]
 
 [dependency-groups]
+community = [
+    "pillow>=11,<13",
+    "pypdfium2>=4.18,<6",
+]
 ocr = [
     { include-group = "corpus" },
     "lingua-core[qa]",

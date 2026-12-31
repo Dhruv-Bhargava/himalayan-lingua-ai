@@ -13,6 +13,9 @@ build/
 !.env.example
 node_modules/
 .next/
+/apps/community/next-env.d.ts
+/apps/community/public/fonts/
+*.tsbuildinfo
 /local_data/
 /artifacts/
 /checkpoints/

@@ -31,4 +31,9 @@ def create_app() -> FastAPI:
     def health() -> HealthResponse:
         return HealthResponse()
 
+    if os.getenv("HLA_COMMUNITY_ENABLED", "0") == "1":
+        from .community import mount
+
+        mount(app, app.state.settings.data_dir / "community")
+
     return app

@@ -1,6 +1,15 @@
 # Project status
 
-Phase 07 tooling and the engineering pilot are complete. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 08 community collection tooling is implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 08 acceptance
+
+- [x] Added an opt-in FastAPI and Next.js workspace for contributor accounts, consent, recordings, text, translation, documents, pronunciation and status.
+- [x] Added language-scoped independent review, adjudication, audio playback, OCR page previews, and audit events.
+- [x] Added bounded SQLite and filesystem storage, device-only drafts, training-consent filtering and export revocation.
+- [x] Added isolated integration tests and documented local setup. There are zero real community contributions.
+
+See the [community collection guide](COMMUNITY_COLLECTION.md) for accounts, workflow, setup and export usage.
 
 ## Phase 07 acceptance
 

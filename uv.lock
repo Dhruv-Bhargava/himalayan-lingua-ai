@@ -345,6 +345,10 @@ dependencies = [
 ]
 
 [package.dev-dependencies]
+community = [
+    { name = "pillow" },
+    { name = "pypdfium2" },
+]
 corpus = [
     { name = "beautifulsoup4" },
     { name = "pdfplumber" },
@@ -380,6 +384,10 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
+community = [
+    { name = "pillow", specifier = ">=11,<13" },
+    { name = "pypdfium2", specifier = ">=4.18,<6" },
+]
 corpus = [
     { name = "beautifulsoup4", specifier = ">=4.13,<5" },
     { name = "pdfplumber", specifier = ">=0.11,<0.12" },

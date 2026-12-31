@@ -12,6 +12,7 @@ Each phase requires approval before it begins.
 | 05 | Construct parallel translation candidates, record alignment evidence, and provide a translation memory, glossary and review-tier exports. |
 | 06 | Engineer consent-scoped online speech, separate ASR, unlabelled and TTS manifests, and audit usable hours and speaker coverage. |
 | 07 | Build native-script OCR datasets, audit the gated Lepcha shard when acquired, validate a small synthetic rendering pilot, and stage separate real-document annotations. |
+| 08 | Collect consented contributions, moderate them through independent review and adjudication, and export eligible records with withdrawal tracking. |
 
 Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.
 

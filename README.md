@@ -14,6 +14,7 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | Parallel corpora | Align documents with documented translation evidence, flag mismatched numbers and names, and manage reviews in a SQLite translation memory. | [Parallel corpus](docs/PARALLEL_CORPUS.md) |
 | Speech corpora | Prepare authorized audio for ASR, unlabelled speech, or TTS using FFmpeg, voice activity detection, quality checks, and transcript review. TTS requires explicit synthesis consent. | [Speech corpus](docs/SPEECH_CORPUS.md) |
 | OCR datasets | Generate synthetic word and line samples with pinned Noto fonts, audit an authorized Lepcha shard, and annotate authentic evaluation pages. | [OCR dataset guide](docs/OCR_DATASET.md) |
+| Community collection | Record or upload consented language material, collect independent reviews, and export approved records with provenance. | [Community workspace](docs/COMMUNITY_COLLECTION.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status
