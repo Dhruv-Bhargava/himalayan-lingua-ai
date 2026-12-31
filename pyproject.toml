@@ -13,6 +13,10 @@ dependencies = [
 ]
 
 [dependency-groups]
+ocr = [
+    { include-group = "corpus" },
+    "lingua-core[qa]",
+]
 speech = [
     "pyarrow>=19,<28",
     "webrtcvad-wheels>=2.0.14,<3",

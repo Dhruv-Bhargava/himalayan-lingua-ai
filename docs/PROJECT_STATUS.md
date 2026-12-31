@@ -1,6 +1,16 @@
 # Project status
 
-Phase 06 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 07 tooling and the engineering pilot are complete. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 07 acceptance
+
+- [x] Added a bounded BhartiOCR TAR audit that verifies the pinned acquisition receipt and flags missing pairs, suspect labels, invalid image metadata, and logical bounding box errors.
+- [x] Added deterministic HarfBuzz and FreeType synthetic generation with licensed and pinned Noto fonts, augmentation, image-label provenance, and a visual review requirement before scaling.
+- [x] Generated 120 engineering images with zero generator issues and inspected the 24-image contact sheet. There are zero eligible OCR training images and zero approved real evaluation pages.
+- [x] Added a local real-document annotation page, validation and separate evaluation staging, and documented a CPU cloud option.
+- [ ] Sample-level BhartiOCR inspection awaits an approved and checksum-verified local Lepcha shard. A native-language pilot awaits authenticated, rights-cleared text and human-reviewed spans.
+
+See the [OCR dataset guide](OCR_DATASET.md) for the exact pilot, audit, annotation and cloud commands.
 
 ## Phase 06 acceptance
 

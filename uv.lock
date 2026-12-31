@@ -359,6 +359,12 @@ dev = [
     { name = "ruff" },
     { name = "webrtcvad-wheels" },
 ]
+ocr = [
+    { name = "beautifulsoup4" },
+    { name = "lingua-core", extra = ["qa"] },
+    { name = "pdfplumber" },
+    { name = "pyarrow" },
+]
 speech = [
     { name = "pyarrow" },
     { name = "webrtcvad-wheels" },
@@ -387,6 +393,12 @@ dev = [
     { name = "pytest", specifier = ">=8,<10" },
     { name = "ruff", specifier = ">=0.11,<1" },
     { name = "webrtcvad-wheels", specifier = ">=2.0.14,<3" },
+]
+ocr = [
+    { name = "beautifulsoup4", specifier = ">=4.13,<5" },
+    { name = "lingua-core", extras = ["qa"], editable = "packages/lingua_core" },
+    { name = "pdfplumber", specifier = ">=0.11,<0.12" },
+    { name = "pyarrow", specifier = ">=19,<28" },
 ]
 speech = [
     { name = "pyarrow", specifier = ">=19,<28" },

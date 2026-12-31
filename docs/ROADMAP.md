@@ -11,6 +11,7 @@ Each phase requires approval before it begins.
 | 04 | Construct audited monolingual corpora from approved acquisitions with extraction, language verification, deduplication, review, and JSONL/Parquet exports. |
 | 05 | Construct parallel translation candidates, record alignment evidence, and provide a translation memory, glossary and review-tier exports. |
 | 06 | Engineer consent-scoped online speech, separate ASR, unlabelled and TTS manifests, and audit usable hours and speaker coverage. |
+| 07 | Build native-script OCR datasets, audit the gated Lepcha shard when acquired, validate a small synthetic rendering pilot, and stage separate real-document annotations. |
 
 Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.
 

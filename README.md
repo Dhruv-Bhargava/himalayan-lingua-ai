@@ -2,7 +2,7 @@
 
 Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha script) and **Bhutia / Sikkimese / Drenjongke** (`sip`, Tibetan script). The goal is to make it practical to read, translate, transcribe, and search material in both languages. Bhutia shares a script with Tibetan and Dzongkha. The project tracks those languages separately and requires source evidence before labelling a record.
 
-**LinguaData Engine** is the part you can run today. It finds candidate resources, checks permissions, preserves originals, and prepares text, translation, and speech datasets for human review. **Himalayan Sahayak** is the planned citizen-facing app for translation, speech, and document OCR.
+**LinguaData Engine** is the part you can run today. It finds candidate resources, checks permissions, preserves originals, and prepares text, translation, speech, and OCR datasets for human review. **Himalayan Sahayak** is the planned citizen-facing app for translation, speech, and document OCR.
 
 ## What works today
 
@@ -13,11 +13,12 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | Monolingual corpora | Extract approved PDFs, HTML and structured text, flag scan or encoding problems, and export candidates for review as JSONL and Parquet with provenance. | [Monolingual corpus](docs/MONOLINGUAL_CORPUS.md) |
 | Parallel corpora | Align documents with documented translation evidence, flag mismatched numbers and names, and manage reviews in a SQLite translation memory. | [Parallel corpus](docs/PARALLEL_CORPUS.md) |
 | Speech corpora | Prepare authorized audio for ASR, unlabelled speech, or TTS using FFmpeg, voice activity detection, quality checks, and transcript review. TTS requires explicit synthesis consent. | [Speech corpus](docs/SPEECH_CORPUS.md) |
+| OCR datasets | Generate synthetic word and line samples with pinned Noto fonts, audit an authorized Lepcha shard, and annotate authentic evaluation pages. | [OCR dataset guide](docs/OCR_DATASET.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status
 
-Through Phase 06, the verified acquisitions are two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The current eligible corpus exports contain **zero native-script monolingual records, zero translation pairs, and zero authorized speech hours**. Engineering fixtures test the software and stay outside those counts.
+Through Phase 07, the verified acquisitions are two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The current eligible corpus exports contain **zero native-script monolingual records, zero translation pairs, zero authorized speech hours, and zero eligible OCR images**. The OCR generator produced 120 engineering images for rendering review.
 
 Translation, ASR, TTS, and OCR inference are future milestones. The project has yet to train or benchmark a model for either target language. [Measured project status](docs/PROJECT_STATUS.md) · [Roadmap](docs/ROADMAP.md)
 

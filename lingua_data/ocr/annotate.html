@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCR page annotation</title>
+<style>
+body{font:16px system-ui;margin:24px;max-width:1150px;color:#1b2327;background:#f4f2ec}
+h1{font-size:1.45rem} main{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:20px}
+canvas{width:100%;height:auto;border:1px solid #637272;background:white;touch-action:none}
+textarea{display:block;width:100%;box-sizing:border-box;margin:6px 0 12px;min-height:110px;font:inherit}
+button,select{font:inherit;margin:4px 0;padding:6px 10px}
+li{overflow-wrap:anywhere;margin-bottom:6px} @media(max-width:720px){main{grid-template-columns:1fr}}
+</style>
+<h1>OCR page annotation</h1>
+<p>Draw a box around one word or line, enter the text as printed, then add the region.</p>
+<main>
+  <canvas id="page" aria-label="Document page with annotation boxes"></canvas>
+  <section>
+    <label for="kind">Region type</label>
+    <select id="kind"><option>line</option><option>word</option></select>
+    <label for="text">Transcription</label>
+    <textarea id="text" spellcheck="false"></textarea>
+    <button id="add">Add region</button>
+    <button id="undo">Remove last region</button>
+    <button id="save">Save annotations</button>
+    <p id="status" role="status"></p>
+    <ol id="regions"></ol>
+  </section>
+</main>
+<script>
+"use strict";
+const meta = __PAGE_META__;
+const get = (name) => document.getElementById(name);
+const canvas = get("page"), context = canvas.getContext("2d"), image = new Image();
+const regions = [];
+let start = null, box = null;
+canvas.width = meta.width;
+canvas.height = meta.height;
+image.src = "page.png";
+image.onload = paint;
+function points(event) {
+  const rect = canvas.getBoundingClientRect();
+  return [Math.max(0, Math.min(meta.width, Math.round((event.clientX-rect.left)*meta.width/rect.width))),
+          Math.max(0, Math.min(meta.height, Math.round((event.clientY-rect.top)*meta.height/rect.height)))];
+}
+function draw(bounds, color) {
+  const [x0,y0,x1,y1] = bounds;
+  context.strokeStyle = color;
+  context.lineWidth = 3;
+  context.strokeRect(x0,y0,x1-x0,y1-y0);
+}
+function paint() {
+  if (image.complete && image.naturalWidth) context.drawImage(image,0,0);
+  for (const region of regions) draw(region.bbox,"#15675c");
+  if (box) draw(box,"#a5391d");
+}
+function update(event) {
+  if (!start) return;
+  const end = points(event);
+  box = [Math.min(start[0],end[0]),Math.min(start[1],end[1]),Math.max(start[0],end[0]),Math.max(start[1],end[1])];
+  paint();
+}
+canvas.onpointerdown = event => {
+  start = points(event);
+  canvas.setPointerCapture(event.pointerId);
+};
+canvas.onpointermove = update;
+canvas.onpointerup = event => { update(event); start = null; };
+canvas.onpointercancel = () => { start = null; box = null; paint(); };
+get("add").onclick = () => {
+  const text = get("text").value;
+  if (!box || box[0] === box[2] || box[1] === box[3] || !text.trim()) {
+    get("status").textContent = "Draw a nonempty box and enter a transcription.";
+    return;
+  }
+  regions.push({bbox:box, text, kind:get("kind").value});
+  const item = document.createElement("li");
+  item.textContent = text;
+  get("regions").append(item);
+  get("text").value = "";
+  box = null;
+  get("status").textContent = regions.length + " regions";
+  paint();
+};
+get("undo").onclick = () => {
+  if (!regions.pop()) return;
+  get("regions").lastElementChild.remove();
+  get("status").textContent = regions.length + " regions";
+  paint();
+};
+get("save").onclick = () => {
+  if (!regions.length) { get("status").textContent = "Add at least one region."; return; }
+  const url = URL.createObjectURL(new Blob([JSON.stringify({image_sha256:meta.image_sha256, regions},null,2)],
+                                           {type:"application/json"}));
+  const link = document.createElement("a");
+  link.href = url; link.download = "annotations.json"; link.click();
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+};
+</script>
+</html>
