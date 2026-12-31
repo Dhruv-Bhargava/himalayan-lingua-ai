@@ -1,6 +1,16 @@
 # Project status
 
-Phase 04 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 05 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 05 acceptance
+
+- [x] Checked parallel-source leads and reverified the three existing acquisitions. No file provided eligible paired sentences or native-script bilingual terms.
+- [x] Implemented attested document matching, bounded paragraph and sentence alignment, structured paired-row ingestion, and length, number, entity and duplicate diagnostics.
+- [x] Added translation memory, glossary, independent review transitions, dataset cards, and training-candidate exports.
+- [x] Published local outputs with zero machine-aligned, human-reviewed and expert-validated pairs for all four language directions.
+- [x] Prepared a prioritized contribution plan for authentic Lepcha and Bhutia translations.
+
+See the [parallel corpus guide](PARALLEL_CORPUS.md) and [contribution plan](TRANSLATION_CONTRIBUTION_PLAN.md).
 
 ## Phase 04 acceptance
 

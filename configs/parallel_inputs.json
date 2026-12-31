@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "inputs": [],
+  "excluded": [
+    {
+      "asset": "asjp-lepcha-wordlist",
+      "reason": "Comparative notation and concept IDs. No authenticated native-script translated sentences or bilingual term pairs."
+    },
+    {
+      "asset": "asjp-sikkimese-wordlist",
+      "reason": "Comparative notation and concept IDs. No authenticated native-script translated sentences or bilingual term pairs."
+    },
+    {
+      "asset": "mainwaring-lepcha-ocr-text",
+      "reason": "Diagnostic-only machine OCR derivative. No Lepcha script, no training clearance, and no sentence alignment."
+    }
+  ]
+}
