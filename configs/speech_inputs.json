@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "recordings": [],
+  "leads": [
+    {"source": "meta-sikkimese", "disposition": "Public sip_Tibt audio and transcripts. The 316342932-byte pilot shard remains unacquired pending consent-scope review and bulk-transfer approval."},
+    {"source": "iculd-words", "disposition": "Request ICULD-0002 isolated words, exact prompt mappings and permitted research purposes."},
+    {"source": "iculd-frames", "disposition": "Request ICULD-0003 frame-sentence recordings, timings, speaker grouping and permitted research purposes."},
+    {"source": "iculd-phonetics", "disposition": "Request individual research-only sessions and consent terms. A phonetic collection is not automatically a continuous ASR corpus."},
+    {"source": "iculd-rhymes", "disposition": "Request only separately authorized spoken readings if useful. Keep songs outside speech manifests."},
+    {"source": "rong-archive", "disposition": "Ask for an authorized pronunciation or oral-history export, per-recording consent, and transcripts with timestamps."},
+    {"source": "grn-lepcha", "disposition": "Uncleared. Use only a custodian-supplied spoken-only export with appropriate training and transcript rights."},
+    {"source": "bl-lsi", "disposition": "Historical collection lead. Exact Lepcha item, transcript and access remain unverified."},
+    {"source": "sidhela", "disposition": "Regional archive. Request exact lep/sip deposit identifiers and scoped access."},
+    {"source": "lepcha-oral-epics", "disposition": "Additional spontaneous/narrative lead. Request deposit identifiers, timings, language identity and participant-specific permissions."},
+    {"source": "iculd-intonation", "disposition": "Additional Bhutia intonation lead. Request ICULD-0007 as a bounded research-only pilot with prompts and timestamps."}
+  ]
+}

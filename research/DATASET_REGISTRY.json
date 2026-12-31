@@ -1141,6 +1141,68 @@
         "https://huggingface.co/api/datasets/openpecha/stok/tree/351ece9480d8eafbbc7dff12f6398dee2d93f576/data"
       ],
       "checked_on": "2026-12-30"
+    },
+    {
+      "id": "lepcha-oral-epics",
+      "title": "Lepcha Oral Epics documentation project",
+      "url": "https://parthapray.github.io/lepcha-oral-epics-sikkim/",
+      "languages": [
+        "lep"
+      ],
+      "language_evidence": "Project identifies documentation of Lepcha oral narratives in Sikkim. Item-level speaker and language checks remain open.",
+      "modality": [
+        "historical and contemporary speech lead",
+        "oral narrative catalogue"
+      ],
+      "access": "permission-required",
+      "available_files": "Project pages describe audio/video documentation. An authorized downloadable speech/transcript bundle is unverified.",
+      "formats": [
+        "HTML (project metadata)"
+      ],
+      "reported_size": "Unknown.",
+      "verified_size": "No speech payload inspected.",
+      "revision": "Project website observed in Phase 06",
+      "licence": "No verified item-level training and recording consent terms.",
+      "training_permission": "Ask the project and narrators' custodians for scoped, spoken-only recording and transcript grants.",
+      "redistribution_permission": "Unverified. Seek express author and participant approval.",
+      "authentication": "Public project description. Obtain custodian approval for source recordings.",
+      "download_instructions": "Request permitted recordings, annotations, identifiers and consent with metadata.",
+      "linguistic_validation": "Use Lepcha speakers to check dialect, transcription and spoken rather than sung performance.",
+      "evidence_urls": [],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "iculd-intonation",
+      "title": "ICULD-0007 Drenjongke intonation",
+      "url": "https://phophono.aa-ken.jp/drenjongke.php",
+      "languages": [
+        "sip"
+      ],
+      "language_evidence": "Catalogue identifies the recording language as Drenjongke/Sikkimese.",
+      "modality": [
+        "speech",
+        "elicited intonation",
+        "text prompts"
+      ],
+      "access": "permission-required",
+      "available_files": "Audio and text reported in the Drenjongke archive table. Exact approved release files not accessed.",
+      "formats": [
+        "Audio format described as 16-bit/44.1 kHz for requestable originals",
+        "Text"
+      ],
+      "reported_size": "121.2 MB and 22.3 minutes according to archive catalogue.",
+      "verified_size": "Reported catalogue metadata only.",
+      "revision": "ICULD-0007",
+      "licence": "Request-only originals. Confirm item-level research, reuse and speaker terms.",
+      "training_permission": "Unverified. Request explicit local research and ASR training permission.",
+      "redistribution_permission": "Unverified. Separate consent and licence needed.",
+      "authentication": "Originals via the archive's Audio Request Form.",
+      "download_instructions": "Submit a scoped request for specified ICULD-0007 files. Confirm consent and checksums before acquisition.",
+      "linguistic_validation": "Confirm genres, speaker/session identifiers, prompt alignment and prosodic annotation with Bhutia reviewers.",
+      "evidence_urls": [
+        "https://phophono.aa-ken.jp/"
+      ],
+      "checked_on": "2026-12-30"
     }
   ]
 }

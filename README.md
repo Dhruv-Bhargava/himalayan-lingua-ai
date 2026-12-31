@@ -1,72 +1,55 @@
 # Himalayan Lingua AI
 
-Himalayan Lingua AI is a community-driven language technology project for Lepcha and Bhutia. LinguaData Engine will manage governed data acquisition and curation. Himalayan Sahayak will provide citizen-facing language tools.
+Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha script) and **Bhutia / Sikkimese / Drenjongke** (`sip`, Tibetan script). The goal is to make it practical to read, translate, transcribe, and search material in both languages. Bhutia shares a script with Tibetan and Dzongkha. The project tracks those languages separately and requires source evidence before labelling a record.
 
-Phase 05 adds attested parallel alignment, a local translation memory, and review-tier exports. See [project status](docs/PROJECT_STATUS.md) and [roadmap](docs/ROADMAP.md).
+**LinguaData Engine** is the part you can run today. It finds candidate resources, checks permissions, preserves originals, and prepares text, translation, and speech datasets for human review. **Himalayan Sahayak** is the planned citizen-facing app for translation, speech, and document OCR.
 
-## Build parallel corpora
+## What works today
 
-```powershell
-uv run --locked --group corpus python -m lingua_data.parallel build --output local_data/phase05-new
-```
+| Component | What you can do | Guide |
+| --- | --- | --- |
+| Source discovery and acquisition | Search public catalogue metadata, inspect licences and access requirements, and download approved files with checksums and receipts. | [Source registry](research/DATASET_REGISTRY.json) · [Acquisition guide](docs/DATA_ACQUISITION.md) |
+| Native-script processing | Preserve original text alongside Unicode NFC, inspect scripts and graphemes, count vocabulary, and check font rendering and tokenizer coverage. | [Linguistic engine](docs/LINGUISTIC_ENGINE.md) |
+| Monolingual corpora | Extract approved PDFs, HTML and structured text, flag scan or encoding problems, and export candidates for review as JSONL and Parquet with provenance. | [Monolingual corpus](docs/MONOLINGUAL_CORPUS.md) |
+| Parallel corpora | Align documents with documented translation evidence, flag mismatched numbers and names, and manage reviews in a SQLite translation memory. | [Parallel corpus](docs/PARALLEL_CORPUS.md) |
+| Speech corpora | Prepare authorized audio for ASR, unlabelled speech, or TTS using FFmpeg, voice activity detection, quality checks, and transcript review. TTS requires explicit synthesis consent. | [Speech corpus](docs/SPEECH_CORPUS.md) |
+| Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
-See the [parallel corpus guide](docs/PARALLEL_CORPUS.md) and [translation contribution plan](docs/TRANSLATION_CONTRIBUTION_PLAN.md).
+## Data and model status
 
-## Build monolingual corpora
+Through Phase 06, the verified acquisitions are two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The current eligible corpus exports contain **zero native-script monolingual records, zero translation pairs, and zero authorized speech hours**. Engineering fixtures test the software and stay outside those counts.
 
-```powershell
-uv run --locked --group corpus python -m lingua_data.corpus --output local_data/phase04-new
-```
+Translation, ASR, TTS, and OCR inference are future milestones. The project has yet to train or benchmark a model for either target language. [Measured project status](docs/PROJECT_STATUS.md) · [Roadmap](docs/ROADMAP.md)
 
-See the [corpus construction guide](docs/MONOLINGUAL_CORPUS.md) for eligibility rules, outputs, and the measured Phase 04 result.
+## Try it locally
 
-## Process native-script text
-
-```powershell
-uv run --locked lingua-core inspect tests/fixtures/lingua_native.jsonl --format jsonl --graphemes
-uv run --locked lingua-core vocab tests/fixtures/lingua_native.jsonl --format jsonl
-```
-
-See the [linguistic engine guide](docs/LINGUISTIC_ENGINE.md) for API behavior, script and tokenizer checks, and reproducible font QA.
-
-## Discover sources
-
-```powershell
-uv run --locked python -m lingua_data.discovery check
-uv run --locked python -m lingua_data.discovery list --language lep
-uv run --locked python -m lingua_data.discovery search --provider github --query Drenjongke
-```
-
-See [source verification](research/SOURCE_VERIFICATION.md) and the [acquisition plan](research/DATA_ACQUISITION_PLAN.md) for source evidence, rights and next steps.
-
-## Acquire approved resources
-
-```powershell
-uv run --locked python -m lingua_data.acquisition preview asjp-lepcha-wordlist
-uv run --locked python -m lingua_data.acquisition download asjp-lepcha-wordlist
-uv run --locked python -m lingua_data.acquisition check asjp-lepcha-wordlist
-```
-
-See the [acquisition guide](docs/DATA_ACQUISITION.md) for resume, extraction, receipts, and approval instructions.
-
-## Run locally
-
-Use uv with CPython 3.11 (preferred) or 3.12. On this laptop use the installed 3.12. Use the workspace cache on Windows if the shared uv cache is inaccessible.
+Install [uv](https://docs.astral.sh/uv/) and use CPython 3.11 or 3.12. The commands below use Windows PowerShell and Python 3.12. Run them from the checkout. FFmpeg and FFprobe are required for speech processing. The catalogue check and linguistic fixture work without acquiring datasets or model weights.
 
 ```powershell
 $env:UV_CACHE_DIR = Join-Path $PWD '.uv-cache'
 uv sync --locked --python 3.12
+uv run --locked python -m lingua_data.discovery check
+uv run --locked lingua-core inspect tests/fixtures/lingua_native.jsonl --format jsonl --graphemes
+```
+
+To start the local API:
+
+```powershell
 uv run --locked uvicorn services.api.main:create_app --factory --host 127.0.0.1 --port 8000 --workers 1
 ```
 
-Open [API documentation](http://127.0.0.1:8000/docs) or call `Invoke-RestMethod http://127.0.0.1:8000/health` from another terminal. A successful response contains `{"status":"ok"}` and indicates API liveness.
+Open the [API docs](http://127.0.0.1:8000/docs) or request [`/health`](http://127.0.0.1:8000/health). The health endpoint returns `{"status":"ok"}`. For local API settings, copy `.env.example` to `.env` and add `--env-file .env` to the server command.
 
-To customize settings, copy `.env.example` to `.env`, then add `--env-file .env` to the server command. Worker and memory settings are budgets reserved for future data jobs. Uvicorn's process count is set separately by its CLI flag.
+To run tests and lint checks:
 
 ```powershell
-uv run --locked pytest
+uv run --locked pytest -q
 uv run --locked ruff check .
 uv run --locked ruff format --check .
 ```
 
-See [hardware](docs/HARDWARE_REPORT.md), [dependencies](docs/DEPENDENCY_MATRIX.md), [governance](docs/DATA_GOVERNANCE.md), and [research](docs/RESEARCH_LOG.md).
+The [linguistic engine guide](docs/LINGUISTIC_ENGINE.md) explains how to enable the optional Unicode, font and tokenizer QA tests. Corpus and speech guides include runnable build and review commands.
+
+## Contribute
+
+The most valuable contributions are rights-cleared native-script documents, attested translations with shared source IDs, consented speech with transcripts, and reviews by native speakers. Start by sharing a source link and describing its language, provenance, and permitted uses. Keep credentials, participant details, consent records, and restricted recordings in authorized private storage. [Data governance](docs/DATA_GOVERNANCE.md) · [Translation contribution plan](docs/TRANSLATION_CONTRIBUTION_PLAN.md) · [Speech archive request steps](docs/SPEECH_CORPUS.md)

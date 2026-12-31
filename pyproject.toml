@@ -13,12 +13,17 @@ dependencies = [
 ]
 
 [dependency-groups]
+speech = [
+    "pyarrow>=19,<28",
+    "webrtcvad-wheels>=2.0.14,<3",
+]
 corpus = [
     "beautifulsoup4>=4.13,<5",
     "pdfplumber>=0.11,<0.12",
     "pyarrow>=19,<28",
 ]
 dev = [
+    { include-group = "speech" },
     { include-group = "corpus" },
     "lingua-core[qa]",
     "pytest>=8,<10",

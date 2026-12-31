@@ -10,6 +10,8 @@ Each phase requires approval before it begins.
 | 03 | Build the native linguistic core, bounded batch tools, Unicode conformance, rendering checks and tokenizer coverage probes. |
 | 04 | Construct audited monolingual corpora from approved acquisitions with extraction, language verification, deduplication, review, and JSONL/Parquet exports. |
 | 05 | Construct parallel translation candidates, record alignment evidence, and provide a translation memory, glossary and review-tier exports. |
-| 06 | Deliver Himalayan Sahayak and validate BHASHINI options, demo reliability and measured results. |
+| 06 | Engineer consent-scoped online speech, separate ASR, unlabelled and TTS manifests, and audit usable hours and speaker coverage. |
 
 Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.
+
+Himalayan Sahayak delivery and BHASHINI validation remain later work.

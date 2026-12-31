@@ -1,6 +1,15 @@
 # Project status
 
-Phase 05 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 06 is complete as of 2026-12-30. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 06 acceptance
+
+- [x] Reviewed Phase 01 speech leads and registered the Lepcha Oral Epics and ICULD-0007 intonation leads.
+- [x] Implemented a consent-gated FFmpeg and WebRTC VAD pipeline, original preservation, timestamp alignment, transcript review, and source-scoped speaker pseudonyms.
+- [x] Tested actual audio decoding, silence and clipping checks, 16 kHz ASR and source-rate TTS derivatives, duplicates, and separate synthesis consent.
+- [x] Published local ASR, unlabelled-speech and TTS manifests and a measured report. The workspace has zero authorized speech acquisitions, so all three manifests contain zero usable hours for both languages.
+
+See the [speech acquisition and corpus guide](SPEECH_CORPUS.md) for exact archive requests, review commands, and audio quality thresholds.
 
 ## Phase 05 acceptance
 
