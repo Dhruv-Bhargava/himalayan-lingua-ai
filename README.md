@@ -15,11 +15,12 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | Speech corpora | Prepare authorized audio for ASR, unlabelled speech, or TTS using FFmpeg, voice activity detection, quality checks, and transcript review. TTS requires explicit synthesis consent. | [Speech corpus](docs/SPEECH_CORPUS.md) |
 | OCR datasets | Generate synthetic word and line samples with pinned Noto fonts, audit an authorized Lepcha shard, and annotate authentic evaluation pages. | [OCR dataset guide](docs/OCR_DATASET.md) |
 | Community collection | Record or upload consented language material, collect independent reviews, and export approved records with provenance. | [Community workspace](docs/COMMUNITY_COLLECTION.md) |
+| Dataset readiness | Audit rights and review evidence, group related records, freeze evaluation manifests, and version private local and cloud-ready subsets with DVC. | [Dataset readiness guide](docs/DATASET_READINESS.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status
 
-Through Phase 07, the verified acquisitions are two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The current eligible corpus exports contain **zero native-script monolingual records, zero translation pairs, zero authorized speech hours, and zero eligible OCR images**. The OCR generator produced 120 engineering images for rendering review.
+The Phase 09 audit verified two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The local and cloud-ready releases contain **zero eligible native-script records**. All target-language tasks are marked `NOT_READY`. The OCR generator produced 120 engineering images for rendering review.
 
 Translation, ASR, TTS, and OCR inference are future milestones. The project has yet to train or benchmark a model for either target language. [Measured project status](docs/PROJECT_STATUS.md) · [Roadmap](docs/ROADMAP.md)
 

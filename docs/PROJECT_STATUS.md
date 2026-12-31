@@ -1,6 +1,15 @@
 # Project status
 
-Phase 08 community collection tooling is implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 09 validation and versioning are implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 09 acceptance
+
+- [x] Reverified the three raw acquisitions and audited extracted-data inventories, corpus and speech manifests, OCR snapshots, and the production community database location.
+- [x] Added versioned schemas, licence and consent checks, Gold/Silver/Bronze tiers, agreement reporting, and duplicate and near-duplicate grouping.
+- [x] Added leakage-resistant split assignment and carry-forward, frozen SHA-256 evaluation manifests, per-language and modality dataset cards and private cloud-ready subsets.
+- [x] Built and verified a local DVC release. All 16 language–modality combinations are `NOT_READY`. The release has zero eligible training or evaluation records and the audit counted 120 unique Bronze engineering images.
+
+See the [readiness guide](DATASET_READINESS.md) for measured counts, readiness gates, and verification commands.
 
 ## Phase 08 acceptance
 
