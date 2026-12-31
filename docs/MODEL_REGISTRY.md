@@ -1,13 +1,17 @@
 # Model registry
 
-Phase 00 records research candidates. Every candidate is unevaluated on lep and sip and unavailable in the API. Weights remain unacquired.
+[The Phase 11 registry](../configs/baselines.json) pins the exact revisions, task heads, language support, checkpoint terms and tokenizer evidence used by the benchmark CLI. The support decisions apply to those artifacts. No checkpoint is promoted to the API.
 
-| Task | Candidate | Licence and promotion requirements |
-| --- | --- | --- |
-| ASR | XLS-R 300M | The reviewed checkpoint is labelled Apache-2.0. Add native-script CTC vocabularies and verify on held-out speech. [Pinned checkpoint card](https://huggingface.co/facebook/wav2vec2-xls-r-300m/tree/13c621bf60edceade45b15915ef17bfbe73e4979) |
-| ASR challengers | MMS, Whisper | Select exact artifacts only after verifying terms, compatibility and meaningful target-language evaluation. [MMS](https://huggingface.co/facebook/mms-1b-all), [Whisper](https://github.com/openai/whisper) |
-| MT | ByT5-small, later ByT5-base if justified | Byte-level adaptation candidate. Confirm revision and checkpoint terms before locking and use approved parallel datasets. [ByT5-small](https://huggingface.co/google/byt5-small) |
-| TTS | VITS | Verify implementation and checkpoint licences separately and use recordings with explicit voice-synthesis consent. [VITS](https://github.com/jaywalnut310/vits) |
-| OCR | PaddleOCR-compatible detection with lightweight CTC or TrOCR | Verify selected assets and font permissions, and measure on frozen real documents. [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), [TrOCR](https://huggingface.co/microsoft/trocr-base-printed) |
+| Task and checkpoint | Target-language finding and checkpoint terms |
+| --- | --- |
+| ASR · XLS-R 300M | Apache-2.0 speech pretraining weights. A trained transcription head and target vocabulary would be needed for evaluation. [Pinned model card](https://huggingface.co/facebook/wav2vec2-xls-r-300m) |
+| ASR · MMS 1B All | CC BY-NC 4.0. The pinned tokenizer lists neither `lep` nor `sip`. Its Tibetan and Dzongkha inventories represent different languages. [MMS inventory](https://huggingface.co/facebook/mms-1b-all/blob/3d33597edbdaaba14a8e858e2c8caa76e3cec0cd/vocab.json) |
+| ASR · Whisper Tiny | Apache-2.0 on the Hub checkpoint, MIT in the upstream repository. The generation configuration has Tibetan conditioning and lacks both target-language tokens. [Checkpoint configuration](https://huggingface.co/openai/whisper-tiny/blob/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/generation_config.json) · [Upstream terms](https://github.com/openai/whisper#license) |
+| ASR · Omnilingual ASR LLM 7B | Apache-2.0. Meta explicitly documents Bhutia conditioning as `sip_Tibt`. The exact release does not list Lepcha. Bhutia evaluation is blocked by the current holdout. [Pinned checkpoint](https://huggingface.co/facebook/omniASR-LLM-7B/tree/4b0bada258b398cb7e6c5b3a6ed5448fb914385b) · [Published language matrix](https://github.com/facebookresearch/omnilingual-asr/blob/81f51e224ce9e74b02cc2a3eaf21b2d91d743455/per_language_results_table_7B_llm_asr.csv) |
+| MT · ByT5-small | Apache-2.0 byte-level denoising checkpoint. It can encode both scripts and needs task-specific translation training. [Model card](https://huggingface.co/google/byt5-small) |
+| MT · NLLB distilled 600M | CC BY-NC 4.0. English, Hindi, Tibetan and Dzongkha language tags are present. Lepcha and Bhutia tags are absent. [Pinned tokenizer](https://huggingface.co/facebook/nllb-200-distilled-600M/blob/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer.json) |
+| TTS · Meta MMS VITS | CC BY-NC 4.0 for the reviewed collection. The publisher lists no Lepcha or Bhutia voice. [Pinned checkpoint list](https://huggingface.co/facebook/mms-tts/blob/44cc7fb408064ef9ea6e7c59130d88cac1274671/README.md) |
+| OCR · Paddle PP-OCRv5 English mobile recognizer | Apache-2.0. The recognizer dictionary has neither script's characters. The published PP-OCRv5 recognition language list lacks both target languages. [Pinned dictionary](https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec/blob/267c36e24c331595590fe7bd72bde2436fd286f2/inference.yml) · [Language list](https://www.paddleocr.ai/v3.8.0/en/version3.x/algorithm/PP-OCRv5/PP-OCRv5_multi_languages.html) |
+| OCR · TrOCR base printed | Exact published BPE can encode both scripts. The checkpoint is documented for the printed SROIE task. Target OCR performance and licence terms for the converted checkpoint remain unverified. The source repository declares MIT. [Pinned checkpoint](https://huggingface.co/microsoft/trocr-base-printed/tree/93450be3f1ed40a930690d951ef3932687cc1892) · [Upstream code and terms](https://github.com/microsoft/unilm/tree/master/trocr) |
 
-For each selected artifact register task, language and script, version and immutable revision, checksum, weight and code licences, dataset lineage, evaluation manifests, metrics, runtime, limitations and promotion decision.
+Phase 11 ran the Phase 03 encoding probes on three engineering fixtures, one Lepcha-script, one Tibetan-script and one mixed. ByT5 and the exact TrOCR BPE each round-tripped all three with zero unknown tokens. These are encoding checks. For a repeatable task evaluation see the [benchmark guide](BASELINE_BENCHMARKS.md).

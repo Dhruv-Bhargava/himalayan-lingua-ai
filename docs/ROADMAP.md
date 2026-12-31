@@ -15,6 +15,7 @@ Each phase requires approval before it begins.
 | 08 | Collect consented contributions, moderate them through independent review and adjudication, and export eligible records with withdrawal tracking. |
 | 09 | Audit available datasets, validate and group records, freeze evaluation manifests, and publish versioned data readiness reports. |
 | 10 | Provide reproducible Kaggle and Colab training infrastructure, hardware-aware run settings, checkpoint recovery, evaluation, and private exports. |
+| 11 | Verify existing model compatibility, run frozen evaluation where eligible, and record quality, inference cost and explicit data blockers. |
 
 Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.
 

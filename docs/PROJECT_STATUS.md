@@ -1,6 +1,16 @@
 # Project status
 
-Phase 10 cloud training infrastructure is implemented. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 11 benchmarking infrastructure and the checkpoint audit are implemented. Real evaluation is blocked by the empty eligible Phase 09 holdout. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 11 acceptance
+
+- [x] Audited nine pinned checkpoint entries across 22 task, language and direction combinations. Verified Meta's Omnilingual ASR LLM 7B as a Bhutia candidate for `sip_Tibt`.
+- [x] Added frozen split and provenance checks, adapters, quality and runtime metrics, blinded TTS review scoring and lightweight run logging. Added a private evaluation notebook and JSON, CSV and Markdown exports.
+- [x] Verified the current frozen release and observed zero eligible ASR recordings, MT pairs, TTS prompts and OCR examples. The Bhutia ASR preflight stopped at `BLOCKED_DATA`, and evaluation-only cloud packing refused an empty archive.
+- [x] Exercised the pipeline locally with engineering fixtures. Both ByT5 and TrOCR round-tripped all three Phase 03 tokenizer fixtures.
+- [ ] Target-language inference requires eligible evaluation data and, for the Bhutia 7B candidate, a compatible approved cloud runtime. No model weights or CUDA session were used in Phase 11.
+
+See the [model registry](MODEL_REGISTRY.md) and [benchmark guide](BASELINE_BENCHMARKS.md).
 
 ## Phase 10 acceptance
 

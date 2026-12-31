@@ -17,13 +17,14 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | Community collection | Record or upload consented language material, collect independent reviews, and export approved records with provenance. | [Community workspace](docs/COMMUNITY_COLLECTION.md) |
 | Dataset readiness | Audit rights and review evidence, group related records, freeze evaluation manifests, and version private local and cloud-ready subsets with DVC. | [Dataset readiness guide](docs/DATASET_READINESS.md) |
 | Cloud training infrastructure | Verify approved datasets and CUDA, run checkpointed experiments, and export private model artifacts in Kaggle or Colab. | [Cloud training guide](docs/CLOUD_TRAINING_GUIDE.md) |
+| Existing-model benchmarks | Audit pinned checkpoints and evaluate eligible frozen ASR, MT, TTS and OCR holdouts with reproducible metrics and reports. | [Benchmark guide](docs/BASELINE_BENCHMARKS.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status
 
 The Phase 09 audit verified two ASJP comparative wordlists and a historical Lepcha dictionary OCR derivative. The wordlists use Latin-script notation and the OCR derivative contains no Lepcha-script characters. The local and cloud-ready releases contain **zero eligible native-script records**. All target-language tasks are marked `NOT_READY`. The OCR generator produced 120 engineering images for rendering review.
 
-Translation, ASR, TTS, and OCR inference are future milestones. The project has yet to train or benchmark a model for either target language. [Measured project status](docs/PROJECT_STATUS.md) · [Roadmap](docs/ROADMAP.md)
+Phase 11 verified Bhutia support (`sip_Tibt`) in Meta's Omnilingual ASR LLM 7B. The frozen evaluation release has zero eligible examples, so project metrics for both languages remain unmeasured. [Model registry](docs/MODEL_REGISTRY.md) · [Measured project status](docs/PROJECT_STATUS.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Try it locally
 

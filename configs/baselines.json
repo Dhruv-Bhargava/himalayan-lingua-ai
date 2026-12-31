@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "xls-r-300m",
+      "task": "asr",
+      "checkpoint": "facebook/wav2vec2-xls-r-300m",
+      "revision": "1a640f32ac3e39899438a2931f9924c02f080a54",
+      "licence": "Apache-2.0",
+      "licence_scope": "permissive",
+      "task_head": "pretraining",
+      "engine": "ctc",
+      "placement": "cuda",
+      "support": {"lep": "unverified", "sip": "unverified"},
+      "tokenizer_evidence": "The pinned pretraining checkpoint supplies no usable target CTC decoding inventory or trained transcription head.",
+      "evidence": ["https://huggingface.co/facebook/wav2vec2-xls-r-300m/tree/1a640f32ac3e39899438a2931f9924c02f080a54"]
+    },
+    {
+      "id": "mms-1b-all",
+      "task": "asr",
+      "checkpoint": "facebook/mms-1b-all",
+      "revision": "3d33597edbdaaba14a8e858e2c8caa76e3cec0cd",
+      "licence": "CC BY-NC 4.0",
+      "licence_scope": "noncommercial",
+      "task_head": "trained",
+      "engine": "mms",
+      "placement": "cuda",
+      "support": {"lep": "unsupported", "sip": "unsupported"},
+      "tokenizer_evidence": "The pinned multilingual CTC vocabulary contains bod and dzo and contains neither lep nor sip. No exact target-language adapter was found in the repository inventory.",
+      "evidence": [
+        "https://huggingface.co/facebook/mms-1b-all/tree/3d33597edbdaaba14a8e858e2c8caa76e3cec0cd",
+        "https://huggingface.co/facebook/mms-1b-all/blob/3d33597edbdaaba14a8e858e2c8caa76e3cec0cd/vocab.json"
+      ]
+    },
+    {
+      "id": "whisper-tiny",
+      "task": "asr",
+      "checkpoint": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "licence": "Apache-2.0 for the pinned Hub checkpoint; upstream OpenAI release MIT",
+      "licence_scope": "permissive",
+      "task_head": "trained",
+      "engine": "whisper",
+      "placement": "either",
+      "support": {"lep": "unsupported", "sip": "unsupported"},
+      "tokenizer_evidence": "The byte-level decoder can encode script bytes, but its generation config has Tibetan bo conditioning and no lep or sip conditioning. Tibetan is a different language.",
+      "evidence": [
+        "https://huggingface.co/openai/whisper-tiny/blob/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/generation_config.json",
+        "https://huggingface.co/openai/whisper-tiny/tree/169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "byt5-small",
+      "task": "mt",
+      "checkpoint": "google/byt5-small",
+      "revision": "68377bdc18a2ffec8a0533fef03b1c513a4dd49d",
+      "licence": "Apache-2.0",
+      "licence_scope": "permissive",
+      "task_head": "pretraining",
+      "engine": "seq2seq",
+      "placement": "cuda",
+      "support": {"lep": "unverified", "sip": "unverified"},
+      "tokenizer_evidence": "UTF-8 bytes round-trip both scripts. The model card documents unsupervised span corruption without supervised translation training.",
+      "evidence": ["https://huggingface.co/google/byt5-small/tree/68377bdc18a2ffec8a0533fef03b1c513a4dd49d"]
+    },
+    {
+      "id": "nllb-600m",
+      "task": "mt",
+      "checkpoint": "facebook/nllb-200-distilled-600M",
+      "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+      "licence": "CC BY-NC 4.0",
+      "licence_scope": "noncommercial",
+      "task_head": "trained",
+      "engine": "nllb",
+      "placement": "cuda",
+      "support": {"lep": "unsupported", "sip": "unsupported"},
+      "tokenizer_evidence": "The pinned tokenizer's added tokens include bod_Tibt, dzo_Tibt, eng_Latn and hin_Deva, with no lep_Lepc or sip_Tibt tags.",
+      "evidence": [
+        "https://huggingface.co/facebook/nllb-200-distilled-600M/tree/f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "https://huggingface.co/facebook/nllb-200-distilled-600M/blob/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer.json"
+      ]
+    },
+    {
+      "id": "vits-mms",
+      "task": "tts",
+      "checkpoint": "facebook/mms-tts",
+      "revision": "44cc7fb408064ef9ea6e7c59130d88cac1274671",
+      "licence": "CC BY-NC 4.0 for the Meta model collection",
+      "licence_scope": "noncommercial",
+      "task_head": "trained",
+      "engine": "vits",
+      "placement": "either",
+      "support": {"lep": "unsupported", "sip": "unsupported"},
+      "tokenizer_evidence": "The publisher's language-conditioned VITS collection has no listed lep or sip voice. No target voice vocabulary to test. Neighbouring voices are not aliases.",
+      "evidence": ["https://huggingface.co/facebook/mms-tts/blob/44cc7fb408064ef9ea6e7c59130d88cac1274671/README.md"]
+    },
+    {
+      "id": "paddleocr-v5-en",
+      "task": "ocr",
+      "checkpoint": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+      "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+      "licence": "Apache-2.0",
+      "licence_scope": "permissive",
+      "task_head": "trained",
+      "engine": "paddle",
+      "placement": "either",
+      "support": {"lep": "unsupported", "sip": "unsupported"},
+      "tokenizer_evidence": "The pinned English recognizer's inference character dictionary contains neither Lepcha nor Tibetan characters. Neither target appears in the published PP-OCRv5 multilingual recognition list.",
+      "evidence": [
+        "https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec/blob/267c36e24c331595590fe7bd72bde2436fd286f2/inference.yml",
+        "https://www.paddleocr.ai/v3.8.0/en/version3.x/algorithm/PP-OCRv5/PP-OCRv5_multi_languages.html"
+      ]
+    },
+    {
+      "id": "trocr-base-printed",
+      "task": "ocr",
+      "checkpoint": "microsoft/trocr-base-printed",
+      "revision": "93450be3f1ed40a930690d951ef3932687cc1892",
+      "licence": "Upstream UniLM repository MIT; pinned Hub conversion does not declare checkpoint terms",
+      "licence_scope": "unverified",
+      "task_head": "trained",
+      "engine": "trocr",
+      "placement": "cuda",
+      "support": {"lep": "unverified", "sip": "unverified"},
+      "tokenizer_evidence": "Byte-level BPE can represent both scripts. The checkpoint is trained for printed SROIE lines. Manufacturer evidence for Lepcha or Bhutia OCR was not found.",
+      "evidence": [
+        "https://huggingface.co/microsoft/trocr-base-printed/tree/93450be3f1ed40a930690d951ef3932687cc1892",
+        "https://github.com/microsoft/unilm/tree/master/trocr",
+        "https://github.com/microsoft/unilm/blob/master/LICENSE"
+      ]
+    },
+    {
+      "id": "omnilingual-llm-7b",
+      "task": "asr",
+      "checkpoint": "facebook/omniASR-LLM-7B",
+      "revision": "4b0bada258b398cb7e6c5b3a6ed5448fb914385b",
+      "licence": "Apache-2.0",
+      "licence_scope": "permissive",
+      "task_head": "trained",
+      "engine": "omnilingual",
+      "placement": "cuda",
+      "support": {"lep": "unsupported", "sip": "supported"},
+      "language_codes": {"sip": "sip_Tibt"},
+      "tokenizer_evidence": "Meta's exact 7B results table and conditioning index contain sip_Tibt. The pinned character tokenizer contains Tibetan-script material and no Lepcha-block characters. Exact benchmark text coverage is tested at inference once labels exist.",
+      "known_training_sources": ["meta-sikkimese", "meta-omnilingual-sip", "omnilingual-asr-corpus"],
+      "weights": {
+        "omniASR-LLM-7B.pt": {"bytes": 31205087103, "sha256": "2dd335727bf1cdb8910e824b456d77a6c2cad4d8994d48bef5ce5193cf846d72"},
+        "omniASR_tokenizer_v7.model": {"bytes": 87607, "sha256": "52f25c7e63b4cb0b27e7fedac9ac79b913a19a815656e5cafa99310ce911e165"}
+      },
+      "evidence": [
+        "https://huggingface.co/facebook/omniASR-LLM-7B/tree/4b0bada258b398cb7e6c5b3a6ed5448fb914385b",
+        "https://github.com/facebookresearch/omnilingual-asr/blob/81f51e224ce9e74b02cc2a3eaf21b2d91d743455/per_language_results_table_7B_llm_asr.csv",
+        "https://github.com/facebookresearch/omnilingual-asr/blob/81f51e224ce9e74b02cc2a3eaf21b2d91d743455/src/omnilingual_asr/models/wav2vec2_llama/lang_ids.py"
+      ]
+    }
+  ]
+}

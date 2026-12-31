@@ -33,9 +33,14 @@ corpus = [
 dev = [
     { include-group = "speech" },
     { include-group = "corpus" },
+    { include-group = "benchmark" },
     "lingua-core[qa]",
     "pytest>=8,<10",
     "ruff>=0.11,<1",
+]
+benchmark = [
+    "psutil>=7,<8",
+    "sacrebleu==2.5.1",
 ]
 
 [tool.uv]
