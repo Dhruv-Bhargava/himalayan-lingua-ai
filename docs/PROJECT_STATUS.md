@@ -1,6 +1,17 @@
 # Project status
 
-Phase 11 benchmarking infrastructure and the checkpoint audit are implemented. Real evaluation is blocked by the empty eligible Phase 09 holdout. Development uses Windows CPython 3.12.16. Further phases require user approval.
+Phase 12 OCR training tooling is implemented. The verified release has zero eligible target training and test rows. Development uses Windows CPython 3.12.16. Further phases require user approval.
+
+## Phase 12 acceptance
+
+- [x] Added grouped synthetic diagnostics and supervised real-line fine-tuning with split and parent checkpoint lineage checks.
+- [x] Implemented CTC and a licence-gated TrOCR challenger, mixed precision, early stopping, recovery, private exports and separate real and synthetic reporting.
+- [x] Added page deskew, PaddleOCR-compatible polygon extraction, reading order, confidence estimates and reviewed lexicon suggestions that retain raw output.
+- [x] Ran CPU engineering checks for CTC overfitting, checkpoint interruption, recovery and export using the preinstalled CPU PyTorch on a separate Python 3.14 runtime.
+- [x] Audited the verified release. Both languages have zero eligible synthetic and real OCR rows. L17 and the BhartiOCR pilot remain pending.
+- [ ] Real model training, challenger comparison and held-out OCR metrics need approved data and an authorized compatible runtime. No hosted GPU run or target checkpoint was produced.
+
+See the [OCR training guide](OCR_TRAINING.md).
 
 ## Phase 11 acceptance
 

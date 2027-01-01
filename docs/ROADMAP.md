@@ -16,6 +16,7 @@ Each phase requires approval before it begins.
 | 09 | Audit available datasets, validate and group records, freeze evaluation manifests, and publish versioned data readiness reports. |
 | 10 | Provide reproducible Kaggle and Colab training infrastructure, hardware-aware run settings, checkpoint recovery, evaluation, and private exports. |
 | 11 | Verify existing model compatibility, run frozen evaluation where eligible, and record quality, inference cost and explicit data blockers. |
+| 12 | Build native-script OCR training, grouped real-line evaluations, and a page recognition adapter with reviewable confidence and lexicon suggestions. |
 
 Model adaptation and comparison depend on eligible, reviewed target-language data, consent, and approved compute.
 

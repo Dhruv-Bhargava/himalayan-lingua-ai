@@ -1,0 +1,12 @@
+{
+  "language": "lep",
+  "architecture": "ctc",
+  "stage": "synthetic",
+  "profile": "tiny",
+  "precision": "auto",
+  "seed": 1019,
+  "epochs": 20,
+  "patience": 4,
+  "batch": 8,
+  "micro_batch": 2
+}

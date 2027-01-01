@@ -18,6 +18,7 @@ Himalayan Lingua AI builds language technology for **Lepcha** (`lep`, Lepcha scr
 | Dataset readiness | Audit rights and review evidence, group related records, freeze evaluation manifests, and version private local and cloud-ready subsets with DVC. | [Dataset readiness guide](docs/DATASET_READINESS.md) |
 | Cloud training infrastructure | Verify approved datasets and CUDA, run checkpointed experiments, and export private model artifacts in Kaggle or Colab. | [Cloud training guide](docs/CLOUD_TRAINING_GUIDE.md) |
 | Existing-model benchmarks | Audit pinned checkpoints and evaluate eligible frozen ASR, MT, TTS and OCR holdouts with reproducible metrics and reports. | [Benchmark guide](docs/BASELINE_BENCHMARKS.md) |
+| Native-script OCR training | Prepare CTC training and TrOCR adaptation, evaluate on approved real lines, and run page OCR with a private trained checkpoint. | [OCR training guide](docs/OCR_TRAINING.md) |
 | Local API | Start the FastAPI service and verify it responds at `GET /health`. | [Architecture](docs/ARCHITECTURE.md) |
 
 ## Data and model status
